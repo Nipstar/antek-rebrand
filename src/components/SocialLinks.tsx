@@ -44,7 +44,7 @@ const socialLinks: SocialLink[] = [
     icon: <ExternalLink className="w-5 h-5" />,
   },
   {
-    name: 'Retell AI Partner',
+    name: 'Certified Retell Gold Partner',
     url: 'https://www.retellai.com/partner/antek-automation',
     icon: <Award className="w-5 h-5" />,
   },

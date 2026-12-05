@@ -60,12 +60,12 @@ export default function Page() {
               Speed-to-lead callbacks, lead qualifying, appointment reminders and customer service. Inbound and outbound, around the clock. This is voice AI doing the whole job, not just answering the phone.
             </p>
             <p className="text-lg text-body leading-normal mb-4 max-w-[60ch]">
-              Antek Automation&rsquo;s AI voice agents call your new leads back within seconds, qualify them, book the good ones, confirm tomorrow&rsquo;s appointments and chase quotes that went quiet. Built for UK businesses losing work to slow follow-up, from {PRICE_TEXT.receptionistMonthly} plus {PRICE_TEXT.receptionistSetup}, and live within 24&ndash;48 hours. Certified Retell AI Partner, based in Andover, Hampshire.
+              Antek Automation&rsquo;s AI voice agents call your new leads back within seconds, qualify them, book the good ones, confirm tomorrow&rsquo;s appointments and chase quotes that went quiet. Built for UK businesses losing work to slow follow-up, from {PRICE_TEXT.receptionistMonthly} plus {PRICE_TEXT.receptionistSetup}, and live within 24&ndash;48 hours. Certified Retell Gold Partner, based in Andover, Hampshire.
             </p>
             <p className="text-body leading-normal mb-4 max-w-[60ch]">
               Need your inbound calls answered? See our <a href="/ai-receptionist" className={LINK}>AI receptionist</a>.
             </p>
-            <p className="text-sm text-muted mb-8">By <a href="/about" className="underline decoration-coral underline-offset-4 hover:text-coral transition-colors">Andy Norman</a>, Founder | 30+ years in technology | Certified Retell AI Partner</p>
+            <p className="text-sm text-muted mb-8">By <a href="/about" className="underline decoration-coral underline-offset-4 hover:text-coral transition-colors">Andy Norman</a>, Founder | 30+ years in technology | Certified Retell Gold Partner</p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <Button variant="primary" onClick={() => setIsVoiceChatOpen(true)}>
                 Try the Demo Now

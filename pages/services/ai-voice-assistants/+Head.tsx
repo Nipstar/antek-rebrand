@@ -6,7 +6,7 @@ export function Head() {
       <title>AI Voice Agents UK | Speed-to-Lead &amp; Customer Service</title>
       <meta
         name="description"
-        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell partner."
+        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell Gold Partner."
       />
       <link rel="canonical" href="https://www.antekautomation.com/services/ai-voice-assistants" />
 
@@ -14,7 +14,7 @@ export function Head() {
       <meta property="og:title" content="AI Voice Agents UK | Speed-to-Lead & Customer Service" />
       <meta
         property="og:description"
-        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell partner."
+        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell Gold Partner."
       />
       <meta property="og:url" content="https://www.antekautomation.com/services/ai-voice-assistants" />
       <meta property="og:type" content="website" />
@@ -25,7 +25,7 @@ export function Head() {
       <meta name="twitter:title" content="AI Voice Agents UK | Speed-to-Lead & Customer Service" />
       <meta
         name="twitter:description"
-        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell partner."
+        content="Custom AI voice agents that call leads back in seconds, qualify and book them, and handle customer service. Inbound and outbound. Certified Retell Gold Partner."
       />
 
       {/* BreadcrumbList Schema */}

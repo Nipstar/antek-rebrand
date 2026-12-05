@@ -132,10 +132,10 @@ export default function Page() {
             <Card className="bg-charcoal h-full">
               <Icon letter="03" size="md" mono />
               <h3 className="font-display font-extrabold text-xl uppercase text-cream mt-4 mb-3">
-                Certified Retell AI Partner
+                Certified Retell Gold Partner
               </h3>
               <p className="text-body leading-relaxed text-sm">
-                One of a handful of certified Retell AI partners in the UK. The technology is enterprise-grade — the price and attitude are not.
+                The technology is enterprise-grade — the price and attitude are not.
               </p>
             </Card>
           </div>

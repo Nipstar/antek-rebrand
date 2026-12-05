@@ -169,7 +169,7 @@ export default function Page() {
       <TrustBlock>
         {/* local testimonial slot — add a Portsmouth testimonial here once signed off in writing */}
         <p className="text-base text-body leading-relaxed mt-8">
-          Antek is a Certified Retell AI Partner with 30+ years in business technology, run from our base in Andover. We build and support every system ourselves &mdash; no offshore handoffs, no account-manager wall between you and the people doing the work.
+          Antek is a Certified Retell Gold Partner with 30+ years in business technology, run from our base in Andover. We build and support every system ourselves &mdash; no offshore handoffs, no account-manager wall between you and the people doing the work.
         </p>
       </TrustBlock>
 

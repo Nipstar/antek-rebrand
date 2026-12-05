@@ -93,7 +93,7 @@ export default function Page() {
               weekends and bank holidays. From {PRICE_TEXT.receptionistMonthly}.
             </p>
             <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
-              Antek Automation&rsquo;s AI receptionist answers every call to your business 24/7, screens callers, captures their details and books appointments into your calendar. It&rsquo;s a virtual receptionist and call answering service for UK businesses, from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell AI Partner based in Andover, Hampshire.
+              Antek Automation&rsquo;s AI receptionist answers every call to your business 24/7, screens callers, captures their details and books appointments into your calendar. It&rsquo;s a virtual receptionist and call answering service for UK businesses, from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell Gold Partner based in Andover, Hampshire.
             </p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <a href="#demo">

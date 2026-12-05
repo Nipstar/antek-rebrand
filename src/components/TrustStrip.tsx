@@ -8,7 +8,7 @@ const PILLS = [
   'Replies within 1 hour Mon–Fri',
   'Free 30-min discovery call',
   'Month-to-month plans',
-  'Certified Retell AI Partner',
+  'Certified Retell Gold Partner',
 ]
 
 export function TrustStrip({ className = '', variant = 'dark' }: TrustStripProps) {

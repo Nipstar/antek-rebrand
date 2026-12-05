@@ -30,7 +30,7 @@ export default function Page() {
               Fixed monthly plans for voice AI and chatbots. One-off projects for workflow automation and GEO audits. Voice plans start with 120 call minutes included. Chatbot conversations are unlimited. No hidden fees.
             </p>
             <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
-              Antek Automation&rsquo;s pricing for UK businesses: an AI receptionist from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, an AI chatbot at {PRICE_TEXT.chatbotMonthly}, workflow automation {PRICE_TEXT.workflowFrom} per project and GEO audits from {PRICE_TEXT.geoQuickCheck}. Monthly plans roll month to month with {PRICES.noticeDays} days&rsquo; notice. Based in Andover, Hampshire, and a Certified Retell AI Partner.
+              Antek Automation&rsquo;s pricing for UK businesses: an AI receptionist from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, an AI chatbot at {PRICE_TEXT.chatbotMonthly}, workflow automation {PRICE_TEXT.workflowFrom} per project and GEO audits from {PRICE_TEXT.geoQuickCheck}. Monthly plans roll month to month with {PRICES.noticeDays} days&rsquo; notice. Based in Andover, Hampshire, and a Certified Retell Gold Partner.
             </p>
             <Button variant="primary" onClick={() => openBookingPopup('pricing-hero')}>
               Book a free 30-min discovery call
@@ -63,7 +63,7 @@ export default function Page() {
                 Same pricing, whether you want the productised <strong className="font-bold text-cream">AI Receptionist</strong> &mdash; answering, screening and booking your inbound calls &mdash; or a broader <strong className="font-bold text-cream">AI voice agent</strong> that also calls new leads back, qualifies them and chases follow-ups. 24/7, including evenings, weekends, and bank holidays.
               </p>
               <p className="text-body leading-normal mb-8 max-w-[60ch]">
-                Every call ends with a summary sent to your phone or email: who called, what they wanted, what was booked. Industry-specific receptionist setups available for plumbers, electricians, HVAC, accountants, lawyers, vets, dentists, and therapists. Built on <a href="https://www.retellai.com" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Retell AI</a> &mdash; Antek Automation is a certified Retell AI partner.
+                Every call ends with a summary sent to your phone or email: who called, what they wanted, what was booked. Industry-specific receptionist setups available for plumbers, electricians, HVAC, accountants, lawyers, vets, dentists, and therapists. Built on <a href="https://www.retellai.com" target="_blank" rel="noopener" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Retell AI</a> &mdash; Antek Automation is a Certified Retell Gold Partner.
               </p>
               <div className="flex flex-wrap gap-x-6 gap-y-2">
                 <a href="/services/ai-voice-assistants" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors font-bold text-cream">

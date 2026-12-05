@@ -189,7 +189,7 @@ export default function Page() {
       <section className="py-12 md:py-16 border-b border-hairline">
         <Container>
           <p className="text-lg md:text-xl text-body leading-relaxed max-w-[65ch]">
-            We&rsquo;re a <span className="font-bold">Certified Retell AI Partner</span> with <span className="font-bold">30+ years in field-service technology</span>, working with Berkshire firms from our base in Andover &mdash; close enough to meet, set up to deliver everything remotely.
+            We&rsquo;re a <span className="font-bold">Certified Retell Gold Partner</span> with <span className="font-bold">30+ years in field-service technology</span>, working with Berkshire firms from our base in Andover &mdash; close enough to meet, set up to deliver everything remotely.
           </p>
         </Container>
       </section>

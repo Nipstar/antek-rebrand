@@ -39,7 +39,7 @@ export function Head() {
       "AI for healthcare clinics",
       "AI for retail businesses",
       "AI for consultancies",
-      "Retell AI partner"
+      "Certified Retell Gold Partner"
     ],
     "image": {
       "@type": "ImageObject",
@@ -109,7 +109,7 @@ export function Head() {
         }
       ],
       "url": "https://www.antekautomation.com/",
-      "description": "Antek Automation is a UK-based AI automation company specialising in AI voice agents, chatbots, n8n workflow automation, and Generative Engine Optimisation (GEO). Based in Andover, Hampshire, we help UK SMBs automate calls, leads, and workflows. Transparent pricing, no offshore handoffs, and a certified Retell AI partnership.",
+      "description": "Antek Automation is a UK-based AI automation company specialising in AI voice agents, chatbots, n8n workflow automation, and Generative Engine Optimisation (GEO). Based in Andover, Hampshire, we help UK SMBs automate calls, leads, and workflows. Transparent pricing, no offshore handoffs, and Certified Retell Gold Partner status.",
       "email": "hello@antekautomation.com",
       "telephone": "+44-3330-389960",
       "address": {
@@ -242,7 +242,7 @@ export function Head() {
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "certification",
-        "name": "Certified Retell AI Partner"
+        "name": "Certified Retell Gold Partner"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -715,18 +715,18 @@ export function Head() {
   return (
     <>
       <title>AI Automation Agency UK | AI Receptionist &amp; Automation</title>
-      <meta name="description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell AI partner." />
+      <meta name="description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell Gold Partner." />
       <link rel="canonical" href="https://www.antekautomation.com/" />
 
       {/* Open Graph */}
       <meta property="og:title" content="AI Automation Agency UK | AI Receptionist &amp; Automation" />
-      <meta property="og:description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell AI partner." />
+      <meta property="og:description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell Gold Partner." />
       <meta property="og:url" content="https://www.antekautomation.com/" />
       <meta property="og:type" content="website" />
 
       {/* Twitter Card */}
       <meta name="twitter:title" content="AI Automation Agency UK | AI Receptionist &amp; Automation" />
-      <meta name="twitter:description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell AI partner." />
+      <meta name="twitter:description" content="Andover-based AI automation agency. AI voice agents, website chatbots, n8n workflow automation and GEO for UK businesses. Certified Retell Gold Partner." />
 
       {/* JSON-LD: WebPage + Organization schema */}
       <script

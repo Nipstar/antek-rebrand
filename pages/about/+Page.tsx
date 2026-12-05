@@ -48,7 +48,7 @@ export default function Page() {
                 Antek Automation is an AI automation company based in Andover, Hampshire, founded by Andy Norman. We build AI voice agents, chatbots, and workflow automation that help UK businesses stop missing calls, respond to customers faster, and eliminate hours of manual admin every week. Andy spent 30+ years in managed technology services before founding Antek — he's not guessing what businesses need, he's lived it.
               </p>
               <p>
-                What we build: an <a href="/ai-receptionist" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI receptionist</a> and <a href="/call-answering-service" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">call answering service</a> that picks up every call 24/7, <a href="/services/ai-chatbots" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">website chatbots</a>, <a href="/services/workflow-automation" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">workflow automation</a> on n8n, and <a href="/services/ai-seo" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI SEO</a> so ChatGPT and Google&rsquo;s AI Overviews recommend you. We&rsquo;re a Certified Retell AI Partner serving UK businesses.
+                What we build: an <a href="/ai-receptionist" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI receptionist</a> and <a href="/call-answering-service" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">call answering service</a> that picks up every call 24/7, <a href="/services/ai-chatbots" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">website chatbots</a>, <a href="/services/workflow-automation" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">workflow automation</a> on n8n, and <a href="/services/ai-seo" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI SEO</a> so ChatGPT and Google&rsquo;s AI Overviews recommend you. We&rsquo;re a Certified Retell Gold Partner serving UK businesses.
               </p>
               <p>
                 Want to see <a href="https://blog.antekautomation.com/7-best-ai-automation-agencies-in-the-uk-2026/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">how we compare with other UK AI automation agencies</a>? We wrote it up.
@@ -168,7 +168,7 @@ export default function Page() {
             <Card>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div>
-                  <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">Certified Retell AI Partner</h3>
+                  <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">Certified Retell Gold Partner</h3>
                   <p className="text-body text-sm leading-relaxed">
                     Retell AI is the platform behind our voice agents. As a certified partner, we have direct access to their engineering team, early access to new features, and proven expertise in building production-grade voice AI. This isn't a side project — it's our core technology partnership.
                   </p>
@@ -197,7 +197,7 @@ export default function Page() {
                 <li><span className="font-bold text-cream">Email:</span> hello@antekautomation.com</li>
                 <li><span className="font-bold text-cream">ICO Registration:</span> ZC133436</li>
                 <li><span className="font-bold text-cream">DUNS Number:</span> 235593033</li>
-                <li><span className="font-bold text-cream">Partnership:</span> Certified Retell AI Partner</li>
+                <li><span className="font-bold text-cream">Partnership:</span> Certified Retell Gold Partner</li>
                 <li><span className="font-bold text-cream">Membership:</span> Federation of Small Businesses (FSB)</li>
                 <li><span className="font-bold text-cream">Services:</span> AI Voice Agents, AI Chatbots, Workflow Automation</li>
                 <li><span className="font-bold text-cream">Areas Served:</span> UK-wide, headquartered in Hampshire</li>
@@ -266,7 +266,7 @@ export default function Page() {
                 <span className="text-coral text-2xl group-open:rotate-45 transition-transform">+</span>
               </summary>
               <div className="px-6 pb-6 text-body leading-relaxed border-t border-hairline pt-4">
-                Yes. Antek is a Certified Retell AI Partner and a member of the Federation of Small Businesses (FSB).
+                Yes. Antek is a Certified Retell Gold Partner and a member of the Federation of Small Businesses (FSB).
               </div>
             </details>
 

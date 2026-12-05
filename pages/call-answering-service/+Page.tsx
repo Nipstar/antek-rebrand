@@ -49,7 +49,7 @@ export default function Page() {
               </Button>
             </div>
             <p className="text-sm text-muted mt-4 tracking-wide">
-              From {PRICE_TEXT.receptionistMonthly} &middot; {PRICE_TEXT.receptionistMinutes} &middot; Setup from &pound;{PRICES.receptionist.setupFrom} &middot; Certified Retell AI Partner
+              From {PRICE_TEXT.receptionistMonthly} &middot; {PRICE_TEXT.receptionistMinutes} &middot; Setup from &pound;{PRICES.receptionist.setupFrom} &middot; Certified Retell Gold Partner
             </p>
             <TrustStrip className="mt-6" />
           </div>
@@ -185,7 +185,7 @@ export default function Page() {
         'An AI call answering service for UK businesses: every call answered 24/7, details captured, appointments booked',
         'An AI answering service, not a human call centre — it answers several calls at once and follows your screening questions every time',
         `From ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} minutes included, ${PRICE_TEXT.receptionistOverage}, ${PRICE_TEXT.receptionistSetup} — <a href="/pricing#ai-receptionist" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
-        `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell AI Partner based in Andover, Hampshire`,
+        `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell Gold Partner based in Andover, Hampshire`,
         'Evenings, weekends and bank holidays covered — <a href="/out-of-hours-call-answering" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">out of hours call answering</a>',
       ]} />
 

@@ -179,7 +179,7 @@ export default function Page() {
         <Container>
           <p className="text-lg text-body leading-relaxed max-w-[65ch]">
             We&rsquo;re a{' '}
-            <a href="/about" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Certified Retell AI Partner</a>{' '}
+            <a href="/about" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Certified Retell Gold Partner</a>{' '}
             with 30+ years of business and systems experience behind us, working from our base in Andover. No call centre, no offshore team &mdash; you deal with the people who build your{' '}
             <a href="/services/ai-voice-assistants" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">voice agents</a>{' '}
             directly.

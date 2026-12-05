@@ -33,7 +33,7 @@ export function Head() {
     hasCredential: {
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'certification',
-      name: 'Certified Retell AI Partner',
+      name: 'Certified Retell Gold Partner',
       recognizedBy: {
         '@type': 'Organization',
         name: 'Retell AI',
@@ -67,7 +67,7 @@ export function Head() {
     '@id': 'https://www.antekautomation.com/about',
     name: 'About Antek Automation',
     description:
-      'Antek Automation is an AI automation agency based in Andover, Hampshire, founded by Andy Norman. 30+ years in technology, Certified Retell AI Partner, building AI voice agents, chatbots and workflow automation for UK businesses.',
+      'Antek Automation is an AI automation agency based in Andover, Hampshire, founded by Andy Norman. 30+ years in technology, Certified Retell Gold Partner, building AI voice agents, chatbots and workflow automation for UK businesses.',
     url: 'https://www.antekautomation.com/about',
     mainEntity: {
       '@id': 'https://www.antekautomation.com/#founder',
@@ -105,7 +105,7 @@ export function Head() {
         name: 'Are you a certified partner?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Antek is a Certified Retell AI Partner and a member of the Federation of Small Businesses (FSB).',
+          text: 'Yes. Antek is a Certified Retell Gold Partner and a member of the Federation of Small Businesses (FSB).',
         },
       },
       {
@@ -132,7 +132,7 @@ export function Head() {
       <title>About Antek Automation | AI Automation Company UK</title>
       <meta
         name="description"
-        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell AI Partner, building AI voice agents and chatbots for UK businesses."
+        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell Gold Partner, building AI voice agents and chatbots for UK businesses."
       />
       <link rel="canonical" href="https://www.antekautomation.com/about" />
 
@@ -140,7 +140,7 @@ export function Head() {
       <meta property="og:title" content="About Antek Automation | AI Automation Company UK" />
       <meta
         property="og:description"
-        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell AI Partner, building AI voice agents and chatbots for UK businesses."
+        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell Gold Partner, building AI voice agents and chatbots for UK businesses."
       />
       <meta property="og:url" content="https://www.antekautomation.com/about" />
       <meta property="og:type" content="website" />
@@ -154,7 +154,7 @@ export function Head() {
       <meta name="twitter:title" content="About Antek Automation | AI Automation Company UK" />
       <meta
         name="twitter:description"
-        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell AI Partner, building AI voice agents and chatbots for UK businesses."
+        content="Meet Andy Norman, founder of Antek Automation. 30+ years in tech, Certified Retell Gold Partner, building AI voice agents and chatbots for UK businesses."
       />
       <meta name="twitter:image" content="https://www.antekautomation.com/og-image.png" />
 

@@ -194,7 +194,7 @@ export default function Page() {
         'Urgent calls are sent to you by SMS, based on rules you set, with optional live transfer to your phone; routine calls are logged and booked for the morning',
         'For trades, property managers, solicitors and anyone whose phone keeps ringing after 5pm',
         `From ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} minutes included, no out-of-hours premium — <a href="/pricing#ai-receptionist" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
-        `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell AI Partner based in Andover, Hampshire`,
+        `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell Gold Partner based in Andover, Hampshire`,
       ]} />
 
       {/* ── FAQ ── */}

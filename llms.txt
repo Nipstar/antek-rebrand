@@ -4,7 +4,7 @@
 
 ## Services
 
-- [AI Voice Agents](https://www.antekautomation.com/services/ai-voice-assistants): Custom AI voice agents that work inbound and outbound — answer calls in a natural voice, and call new leads back in seconds, qualify them, confirm appointments and chase follow-ups. 24/7. From £97/month + setup from £497. Certified Retell AI partner.
+- [AI Voice Agents](https://www.antekautomation.com/services/ai-voice-assistants): Custom AI voice agents that work inbound and outbound — answer calls in a natural voice, and call new leads back in seconds, qualify them, confirm appointments and chase follow-ups. 24/7. From £97/month + setup from £497. Certified Retell Gold Partner.
 - [AI Chatbots](https://www.antekautomation.com/services/ai-chatbots): Custom-trained website chatbots that answer questions, capture leads, book appointments, and qualify prospects. Handles ~80% of conversations autonomously. From £57/month + £297 setup.
 - [Workflow Automation](https://www.antekautomation.com/services/workflow-automation): Business process automation built on n8n (open source) connecting 400+ tools including Google Workspace, Xero, Stripe, HubSpot, Slack, and WhatsApp. One-off projects from £250. Saves 10-20 hours/week.
 - [Generative Engine Optimisation Agency](https://www.antekautomation.com/services/geo): UK GEO agency — citability optimisation, schema, llms.txt, entity building and AI answer monitoring to get businesses cited by ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews. Free AI Visibility Check; full GEO Audit £247.
@@ -16,7 +16,7 @@
 
 ## About
 
-- [About](https://www.antekautomation.com/about): About Antek Automation and founder Andy Norman. 30+ years in technology, Certified Retell AI Partner, FSB member. Based in Andover, Hampshire.
+- [About](https://www.antekautomation.com/about): About Antek Automation and founder Andy Norman. 30+ years in technology, Certified Retell Gold Partner, FSB member. Based in Andover, Hampshire.
 - [Homepage](https://www.antekautomation.com): AI automation agency overview — four services (voice, chat, automation, GEO) with illustrative case studies.
 - [Pricing](https://www.antekautomation.com/pricing): Transparent pricing for AI Voice & Receptionist, AI Chatbot, Workflow Automation and GEO Audit, with a side-by-side comparison table.
 - [Contact](https://www.antekautomation.com/contact): Contact form, Cal.com booking, phone (0333 038 9960), email (hello@antekautomation.com), office location in Andover, Hampshire.
@@ -41,7 +41,7 @@
 - Headquarters: Chantry House, 38 Chantry Way, Andover, Hampshire, SP10 1LZ
 - Phone: 0333 038 9960
 - Founder: Andy Norman (30+ years in technology)
-- Certified Retell AI Partner, FSB member
+- Certified Retell Gold Partner, FSB member
 - Pricing: AI Voice Agents & AI Receptionist from £97/month + setup from £497 · AI Chatbots from £57/month + setup from £297 · Workflow Automation from £250 (one-off) · GEO Audit from £247
 - Industries served: Hospitality, dental, legal, accounting, trades, cleaning, estate agents, restaurants, salons, fitness, property management, veterinary
 

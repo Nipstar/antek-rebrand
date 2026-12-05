@@ -70,7 +70,7 @@ export default function Page() {
             What Is <span className="text-coral">Antek Automation?</span>
           </HeadlineBlock>
           <p className="snippet-bait text-lg text-body leading-relaxed max-w-[65ch]">
-            Antek Automation is a UK-based AI automation company specialising in AI voice agents, chatbots, n8n workflow automation, and Generative Engine Optimisation (GEO). Based in Andover, Hampshire, we help UK SMBs automate calls, leads, and workflows. Transparent pricing, no offshore handoffs, and a certified Retell AI partnership.
+            Antek Automation is a UK-based AI automation company specialising in AI voice agents, chatbots, n8n workflow automation, and Generative Engine Optimisation (GEO). Based in Andover, Hampshire, we help UK SMBs automate calls, leads, and workflows. Transparent pricing, no offshore handoffs, and Certified Retell Gold Partner status.
           </p>
           <p className="text-lg text-body leading-relaxed max-w-[65ch] mt-6">
             See how we compare with other UK AI automation agencies in our round-up of the <a href="https://blog.antekautomation.com/7-best-ai-automation-agencies-in-the-uk-2026/" target="_blank" rel="noopener noreferrer" className={LINK}>best AI automation agencies in the UK</a>.

@@ -177,7 +177,7 @@ export default function Page() {
       {/* ── 6. PROOF (governed TrustBlock + credibility line) ── */}
       <TrustBlock>
         <p className="mt-8 text-body leading-relaxed text-base md:text-lg">
-          Antek is a Certified Retell AI Partner, drawing on 30+ years in technology and run from our base at Andover in Hampshire. Every Bournemouth build is delivered and supported remotely as standard, with face-to-face on the coast where it genuinely helps.
+          Antek is a Certified Retell Gold Partner, drawing on 30+ years in technology and run from our base at Andover in Hampshire. Every Bournemouth build is delivered and supported remotely as standard, with face-to-face on the coast where it genuinely helps.
         </p>
       </TrustBlock>
 

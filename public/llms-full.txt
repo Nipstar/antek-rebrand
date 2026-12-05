@@ -4,7 +4,7 @@
 ## About
 Antek Automation is a UK-based AI automation company founded by Andy Norman. With 30+ years in technology, Andy set up Antek Automation after seeing local tradespeople and service businesses losing work to missed calls, slow follow-ups, and admin overload.
 
-The company is based at Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ. Antek Automation is a Certified Retell AI Partner and FSB (Federation of Small Businesses) member. The company serves UK businesses nationwide, with a particular focus on service businesses, tradespeople, and SMEs.
+The company is based at Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ. Antek Automation is a Certified Retell Gold Partner and FSB (Federation of Small Businesses) member. The company serves UK businesses nationwide, with a particular focus on service businesses, tradespeople, and SMEs.
 
 Phone: 0333 038 9960
 Email: hello@antekautomation.com
@@ -137,7 +137,7 @@ Headquartered in Andover, Hampshire. UK-wide remote delivery.
 Hospitality, dental practices, legal firms, accounting practices, trades (plumbers, electricians, HVAC, builders, roofers), cleaning companies, estate agents, salons, fitness and wellness, property management, veterinary practices, professional services, IT and MSPs.
 
 ## Key Differentiators
-- Certified Retell AI Partner (voice AI)
+- Certified Retell Gold Partner (voice AI)
 - Hampshire-based, London-quality delivery at non-London prices
 - 30+ years in service business technology
 - Builds AI systems daily using the same technology stack as GEO auditing

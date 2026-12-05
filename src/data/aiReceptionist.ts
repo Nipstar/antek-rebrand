@@ -51,7 +51,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'electricians',
     name: 'Electricians',
     metaTitle: 'AI Receptionist for Electricians UK | Never Miss a Job',
-    metaDescription: 'An AI receptionist for UK electricians \u2014 answers every call and books jobs 24/7 while you\u2019re on the tools. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK electricians \u2014 answers every call and books jobs 24/7 while you\u2019re on the tools. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Zap',
     gridDescription: 'AI phone answering that screens emergency vs routine calls while you\u2019re on the tools.',
 
@@ -108,7 +108,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'plumbers',
     name: 'Plumbers',
     metaTitle: 'Plumber Answering Service UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK plumbers \u2014 answers every call and books callouts 24/7 while you\u2019re on the job. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK plumbers \u2014 answers every call and books callouts 24/7 while you\u2019re on the job. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Droplets',
     gridDescription: 'AI phone answering that captures emergency leaks and boiler breakdowns while you\u2019re on a job.',
 
@@ -166,7 +166,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'hvac',
     name: 'HVAC Engineers',
     metaTitle: 'AI Receptionist for HVAC Engineers UK | Never Miss a Job',
-    metaDescription: 'An AI receptionist for UK HVAC engineers \u2014 answers every call and books jobs 24/7, even through peak season. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK HVAC engineers \u2014 answers every call and books jobs 24/7, even through peak season. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Thermometer',
     gridDescription: 'AI phone answering that triages heating and cooling emergencies while you\u2019re on a rooftop.',
 
@@ -225,7 +225,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'accountants',
     name: 'Accountants',
     metaTitle: 'Answering Service for Accountants UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK accountants \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK accountants \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Calculator',
     gridDescription: 'AI phone answering that screens new client enquiries while you\u2019re buried in returns.',
 
@@ -284,7 +284,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'lawyers',
     name: 'Lawyers & Solicitors',
     metaTitle: 'Answering Service for Solicitors | AI Receptionist UK',
-    metaDescription: 'An AI receptionist for UK law firms \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK law firms \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Scale',
     gridDescription: 'AI phone answering that screens client enquiries and captures case details while you\u2019re in meetings.',
 
@@ -342,7 +342,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'veterinary-practices',
     name: 'Veterinary Practices',
     metaTitle: 'Veterinary Answering Service UK | AI Vet Receptionist',
-    metaDescription: 'An AI receptionist for UK vets \u2014 answers every call, triages urgent cases and books appointments 24/7. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK vets \u2014 answers every call, triages urgent cases and books appointments 24/7. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Stethoscope',
     gridDescription: 'AI phone answering that triages emergencies and books appointments while your team focuses on patients.',
 
@@ -401,7 +401,7 @@ export const industries: Record<string, IndustryData> = {
     slug: 'dentists',
     name: 'Dentists',
     metaTitle: 'Dental Answering Service UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK dentists \u2014 answers every call and fills appointments 24/7, even out of hours. Certified Retell partner. Hear a live demo.',
+    metaDescription: 'An AI receptionist for UK dentists \u2014 answers every call and fills appointments 24/7, even out of hours. Certified Retell Gold Partner. Hear a live demo.',
     iconName: 'Smile',
     gridDescription: 'AI phone answering that books appointments and triages dental emergencies while your team treats patients.',
 

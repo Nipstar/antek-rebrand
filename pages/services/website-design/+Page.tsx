@@ -80,7 +80,7 @@ const proof = [
   'Fixed quote before we start',
   'You own the finished site',
   'Built for Google and AI search',
-  'Certified Retell AI Partner',
+  'Certified Retell Gold Partner',
 ]
 
 export default function Page() {
