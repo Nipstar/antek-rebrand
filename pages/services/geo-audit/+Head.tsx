@@ -85,6 +85,13 @@ export function Head() {
             offers: [
               {
                 '@type': 'Offer',
+                name: 'Free AI Visibility Check',
+                price: '0',
+                priceCurrency: 'GBP',
+                description: 'Free check of whether ChatGPT, Perplexity, Gemini and Google AI Overviews name your business or your competitors.',
+              },
+              {
+                '@type': 'Offer',
                 name: 'Quick Check',
                 price: String(PRICES.geo.quickCheck),
                 priceCurrency: 'GBP',
@@ -104,6 +111,14 @@ export function Head() {
                 priceCurrency: 'GBP',
                 offerCount: '1',
                 description: 'Full Audit included plus hands-on implementation: schema deployment, content restructuring, llms.txt setup, directory submissions, re-test to measure improvement. Final price scoped to site size and complexity.',
+              },
+              {
+                '@type': 'Offer',
+                name: 'Monthly GEO Retainer',
+                price: String(PRICES.geo.retainerFrom),
+                priceCurrency: 'GBP',
+                priceSpecification: { '@type': 'UnitPriceSpecification', price: String(PRICES.geo.retainerFrom), priceCurrency: 'GBP', unitText: 'MONTH' },
+                description: `From £${PRICES.geo.retainerFrom}/month. ${PRICES.geo.retainerMinimumMonths}-month foundation period, then rolling monthly.`,
               },
             ],
             potentialAction: {
@@ -148,7 +163,7 @@ export function Head() {
                 name: 'How long does a GEO audit take?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: "All audits are delivered within 24 hours. Ongoing fixes are handled through the monthly GEO retainer.",
+                  text: "All audits are delivered within 24 hours. Ongoing fixes are handled through the Monthly GEO Retainer.",
                 },
               },
               {

@@ -67,7 +67,7 @@
       }
     ],
     "retainer": {
-      "name": "Monthly Retainer",
+      "name": "Monthly GEO Retainer",
       "fromMonthly": 497,
       "minimumMonths": 3,
       "then": "rolling monthly"

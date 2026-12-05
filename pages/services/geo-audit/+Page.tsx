@@ -56,7 +56,7 @@ export default function Page() {
       <QuickRecap items={[
         'A GEO audit (Generative Engine Optimisation) measures how visible your business is in AI-generated answers — ChatGPT, Perplexity, Google AI Overviews, Claude, and Gemini',
         'For UK SMEs that rely on being found online, especially those already investing in SEO or Google Ads',
-        `Quick Check ${PRICE_TEXT.geoQuickCheck} one-off · Full Audit ${PRICE_TEXT.geoFullAudit} · Audit + Fix ${PRICE_TEXT.geoAuditFixFrom} · Retainer ${PRICE_TEXT.geoRetainerFrom} (${PRICES.geo.retainerMinimumMonths}-month minimum) — <a href="/pricing#geo-audit" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
+        `Quick Check ${PRICE_TEXT.geoQuickCheck} one-off · Full Audit ${PRICE_TEXT.geoFullAudit} · Audit + Fix ${PRICE_TEXT.geoAuditFixFrom} · Monthly GEO Retainer ${PRICE_TEXT.geoRetainerFrom} (${PRICES.geo.retainerMinimumMonths}-month foundation period) — <a href="/pricing#geo-audit" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
         'All audits delivered within 24 hours',
         'GEO is ongoing work — most clients start with an audit, then move to a monthly retainer',
       ]} />
@@ -480,7 +480,7 @@ export default function Page() {
                 <span className="text-coral text-2xl group-open:rotate-45 transition-transform">+</span>
               </summary>
               <div className="px-6 pb-6 text-body leading-relaxed border-t border-hairline pt-4">
-                All audits are delivered within 24 hours. Ongoing fixes are handled through the monthly GEO retainer.
+                All audits are delivered within 24 hours. Ongoing fixes are handled through the Monthly GEO Retainer.
               </div>
             </details>
 

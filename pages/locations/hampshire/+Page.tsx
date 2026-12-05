@@ -328,7 +328,7 @@ export default function Page() {
             <a href="/services/geo-audit#visibility-check">
               <Button variant="primary">Get Your Free AI Visibility Check &rarr;</Button>
             </a>
-            <p className="font-mono text-sm text-muted mt-3">Free check, results in 48 hours. <a href="/services/geo-audit" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Full GEO audit</a> from &pound;247, delivered in 24 hours.</p>
+            <p className="font-mono text-sm text-muted mt-3">Free check, results in 48 hours. <a href="/services/geo-audit" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">GEO Audit</a> from &pound;247 (Quick Check), delivered in 24 hours.</p>
           </div>
         </Container>
       </section>

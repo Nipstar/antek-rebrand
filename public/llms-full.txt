@@ -75,12 +75,13 @@ Page: https://www.antekautomation.com/services/geo-audit
 GEO — Generative Engine Optimisation — gets your business cited in AI-generated answers from ChatGPT, Perplexity, Google AI Overviews, Claude, and Gemini.
 
 Pricing:
+- Free AI Visibility Check: £0 — automated check of whether the AI engines name you or your competitors
 - Quick Check: £247 — AI visibility across 4 platforms, 10 prompts tested, citation readiness score, top 5 priorities, Loom walkthrough + 1-page PDF
 - Full Audit: £497 — everything in Quick Check plus full technical review, schema audit, content analysis, 3 competitor benchmarks, 30+ test prompts
 - Audit + Fix: from £997 — Full Audit plus we implement the priority fixes. Final price scoped to site size and complexity, since larger or messier sites need more work.
-- Monthly Retainer: from £497/month (min 3 months) — ongoing citation monitoring, content updates, schema maintenance, monthly report, quarterly strategy call
+- Monthly GEO Retainer: from £497/month (3-month foundation period) — ongoing citation monitoring, content updates, schema maintenance, monthly report, quarterly strategy call
 
-All audits delivered within 24 hours. Ongoing fixes handled via the monthly retainer.
+All audits delivered within 24 hours. Ongoing fixes handled via the Monthly GEO Retainer.
 
 ### Generative Engine Optimisation Agency
 Page: https://www.antekautomation.com/services/geo
@@ -114,7 +115,7 @@ Full transparent pricing for all five products with comparison table, per-produc
 - Chat transcript retention: 12 months
 - Data residency: UK/EU
 - GDPR compliant. DPA available on request.
-- No contracts on AI receptionist, chatbot and workflow plans. Monthly plans roll month to month with 30 days' notice. The GEO retainer has a 3-month minimum.
+- No contracts on AI receptionist, chatbot and workflow plans. Monthly plans roll month to month with 30 days' notice. The Monthly GEO Retainer starts with a 3-month foundation period.
 
 ## Service Areas
 Headquartered in Andover, Hampshire. UK-wide remote delivery.

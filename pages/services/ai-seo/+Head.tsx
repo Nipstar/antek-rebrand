@@ -64,8 +64,8 @@ export function Head() {
             serviceType: 'AI SEO',
             url: 'https://www.antekautomation.com/services/ai-seo',
             offers: [
-              { '@type': 'Offer', name: 'AI Visibility Check', price: '0', priceCurrency: 'GBP', description: 'Free AI Visibility Check — both halves of your search presence, in plain English, within 48 hours.' },
-              { '@type': 'Offer', name: 'GEO Audit', price: String(PRICES.geo.quickCheck), priceCurrency: 'GBP', description: 'One-off scored report with a prioritised fix list.' },
+              { '@type': 'Offer', name: 'Free AI Visibility Check', price: '0', priceCurrency: 'GBP', description: 'Free AI Visibility Check — both halves of your search presence, in plain English, within 48 hours.' },
+              { '@type': 'Offer', name: 'Quick Check', price: String(PRICES.geo.quickCheck), priceCurrency: 'GBP', description: 'One-off scored report with a prioritised fix list.' },
               { '@type': 'Offer', name: 'AI SEO Retainer', price: String(PRICES.geo.retainerFrom), priceCurrency: 'GBP', priceSpecification: { '@type': 'UnitPriceSpecification', price: String(PRICES.geo.retainerFrom), priceCurrency: 'GBP', unitText: 'MONTH' }, description: 'Monthly AI SEO retainer — strategy, content, technical work and reporting across Google and the AI engines. ' + `${PRICES.geo.retainerMinimumMonths}-month minimum, then rolling monthly.` },
             ],
             potentialAction: {

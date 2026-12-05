@@ -29,7 +29,7 @@ export const faq = [
   },
   {
     q: "What happens if I want to cancel?",
-    a: `Give us ${PRICES.noticeDays} days' notice (the GEO retainer has a ${PRICES.geo.retainerMinimumMonths}-month minimum first). We'll return your data in a portable format. Workflow automations built on n8n keep running — you own them, not us.`,
+    a: `Give us ${PRICES.noticeDays} days' notice (the Monthly GEO Retainer has a ${PRICES.geo.retainerMinimumMonths}-month foundation period first). We'll return your data in a portable format. Workflow automations built on n8n keep running — you own them, not us.`,
   },
   {
     q: "How quickly will I see results?",

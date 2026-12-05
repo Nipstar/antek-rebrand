@@ -115,8 +115,8 @@ export function Head() {
       },
       {
         '@type': 'Offer',
-        name: 'GEO Monthly Retainer',
-        description: `From £${PRICES.geo.retainerFrom}/month. ${PRICES.geo.retainerMinimumMonths}-month minimum, then rolling monthly.`,
+        name: 'Monthly GEO Retainer',
+        description: `From £${PRICES.geo.retainerFrom}/month. ${PRICES.geo.retainerMinimumMonths}-month foundation period, then rolling monthly.`,
         price: PRICES.geo.retainerFrom.toFixed(2),
         priceCurrency: 'GBP',
         priceSpecification: {

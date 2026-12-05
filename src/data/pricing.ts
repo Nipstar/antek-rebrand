@@ -59,4 +59,4 @@ export const PRICE_TEXT = {
 // The one true line about contracts. The GEO retainer has a minimum term,
 // so "no contracts, no minimum terms" is never true site-wide.
 export const CONTRACT_TERMS =
-  `No contracts on AI receptionist, chatbot and workflow plans. Monthly plans roll month to month with ${PRICES.noticeDays} days' notice. The GEO retainer has a ${PRICES.geo.retainerMinimumMonths}-month minimum.`
+  `No contracts on AI receptionist, chatbot and workflow plans. Monthly plans roll month to month with ${PRICES.noticeDays} days' notice. The Monthly GEO Retainer starts with a ${PRICES.geo.retainerMinimumMonths}-month foundation period.`

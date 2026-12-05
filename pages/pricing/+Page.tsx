@@ -289,7 +289,7 @@ export default function Page() {
                     'Content updates as AI rewarding patterns evolve',
                     'Schema maintenance and new structured data',
                     'Monthly report + quarterly strategy call',
-                    `${PRICES.geo.retainerMinimumMonths}-month minimum, then rolling monthly`,
+                    `${PRICES.geo.retainerMinimumMonths}-month foundation period, then rolling monthly`,
                   ].map((b, i) => (
                     <li key={i} className="flex items-start gap-2">
                       <span className="text-coral font-bold shrink-0">&bull;</span>

@@ -276,9 +276,9 @@ export default function Page() {
             </div>
 
             <div className="bg-charcoal border-2 border-hairline p-6 md:p-8">
-              <h3 className="font-display font-extrabold text-2xl uppercase text-cream mb-2">GEO Retainer &mdash; {PRICE_TEXT.geoRetainerFrom}</h3>
+              <h3 className="font-display font-extrabold text-2xl uppercase text-cream mb-2">Monthly GEO Retainer &mdash; {PRICE_TEXT.geoRetainerFrom}</h3>
               <p className="text-body leading-relaxed max-w-[60ch]">
-                We do the fixes, build the citations and monitor the engines monthly. Projects from &pound;{PRICES.geo.auditFixFrom}. {PRICES.geo.retainerMinimumMonths}-month minimum, then rolling monthly.
+                We do the fixes, build the citations and monitor the engines monthly. Audit + Fix projects from &pound;{PRICES.geo.auditFixFrom}. {PRICES.geo.retainerMinimumMonths}-month foundation period, then rolling monthly.
               </p>
             </div>
           </div>

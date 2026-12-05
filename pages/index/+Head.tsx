@@ -487,7 +487,11 @@ export function Head() {
                 "@type": "OfferCatalog",
                 "name": "GEO Pricing",
                 "itemListElement": [
-                  { "@type": "Offer", "name": "GEO Audit", "description": "From — entry-level GEO audit", "price": "247", "priceCurrency": "GBP", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "247", "priceCurrency": "GBP", "unitText": "one-time" } }
+                  { "@type": "Offer", "name": "Free AI Visibility Check", "price": "0", "priceCurrency": "GBP" },
+                  { "@type": "Offer", "name": "Quick Check", "description": "Entry-level GEO audit", "price": String(PRICES.geo.quickCheck), "priceCurrency": "GBP", "priceSpecification": { "@type": "UnitPriceSpecification", "price": String(PRICES.geo.quickCheck), "priceCurrency": "GBP", "unitText": "one-time" } },
+                  { "@type": "Offer", "name": "Full Audit", "price": String(PRICES.geo.fullAudit), "priceCurrency": "GBP", "priceSpecification": { "@type": "UnitPriceSpecification", "price": String(PRICES.geo.fullAudit), "priceCurrency": "GBP", "unitText": "one-time" } },
+                  { "@type": "AggregateOffer", "name": "Audit + Fix", "lowPrice": String(PRICES.geo.auditFixFrom), "priceCurrency": "GBP", "offerCount": "1" },
+                  { "@type": "Offer", "name": "Monthly GEO Retainer", "description": `${PRICES.geo.retainerMinimumMonths}-month foundation period, then rolling monthly`, "price": String(PRICES.geo.retainerFrom), "priceCurrency": "GBP", "priceSpecification": { "@type": "UnitPriceSpecification", "price": String(PRICES.geo.retainerFrom), "priceCurrency": "GBP", "unitText": "MONTH" } }
                 ]
               }
             }
