@@ -5,6 +5,7 @@ import { Icon } from '../../src/components/Icon';
 import { Container } from '../../src/components/Container';
 import { HeadlineBlock } from '../../src/components/HeadlineBlock';
 import { ReviewsStrip } from '../../src/components/ReviewsStrip';
+import { products } from '../../src/data/products';
 
 export default function Page() {
   return (
@@ -51,10 +52,36 @@ export default function Page() {
                 What we build: an <a href="/ai-receptionist" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI receptionist</a> and <a href="/call-answering-service" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">call answering service</a> that picks up every call 24/7, <a href="/services/ai-chatbots" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">website chatbots</a>, <a href="/services/workflow-automation" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">workflow automation</a> on n8n, and <a href="/services/ai-seo" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">AI SEO</a> so ChatGPT and Google&rsquo;s AI Overviews recommend you. We&rsquo;re a Certified Retell Gold Partner serving UK businesses.
               </p>
               <p>
+                Antek Automation also builds and runs its own products: <a href="https://propertymanagementafterhoursansweringservice.com" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">MaeDay</a>, <a href="https://callmaren.com" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Call Maren</a>, <a href="https://callsbooked.co.uk" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">CallsBooked</a>, <a href="https://buildingsauce.com" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">Building Sauce</a> and <a href="https://jobslocked.com" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">JobsLocked</a>.
+              </p>
+              <p>
                 Want to see <a href="https://blog.antekautomation.com/7-best-ai-automation-agencies-in-the-uk-2026/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">how we compare with other UK AI automation agencies</a>? We wrote it up.
               </p>
             </div>
           </Card>
+        </Container>
+      </section>
+
+      {/* Products we run */}
+      <section className="py-20 md:py-28">
+        <Container>
+          <HeadlineBlock className="mb-10">
+            Products We <span className="text-coral">Run</span>
+          </HeadlineBlock>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+            {products.map((product) => (
+              <a key={product.name} href={product.url} className="block group">
+                <Card hover className="h-full">
+                  <h3 className="font-display font-extrabold text-2xl uppercase text-cream mb-3 group-hover:text-coral transition-colors">
+                    {product.name}
+                  </h3>
+                  <p className="text-body leading-relaxed">
+                    {product.description}
+                  </p>
+                </Card>
+              </a>
+            ))}
+          </div>
         </Container>
       </section>
 

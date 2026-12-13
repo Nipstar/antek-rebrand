@@ -1,4 +1,5 @@
 import { CONTRACT_TERMS, PRICES } from '../../src/data/pricing';
+import { productOrganizations } from '../../src/data/products';
 
 import reviewsData from '../../src/data/reviews.json'
 
@@ -239,6 +240,7 @@ export function Head() {
           "https://about.me/andynorman"
         ]
       },
+      "subOrganization": productOrganizations,
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "certification",

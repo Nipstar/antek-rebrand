@@ -1,3 +1,5 @@
+import { productOrganizations } from '../../src/data/products';
+
 export function Head() {
   const personSchema = {
     '@context': 'https://schema.org',
@@ -40,6 +42,28 @@ export function Head() {
         url: 'https://www.retellai.com',
       },
     },
+  };
+
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': 'https://www.antekautomation.com/#organization',
+    name: 'Antek Automation',
+    url: 'https://www.antekautomation.com/',
+    description:
+      'Antek Automation is an AI automation agency based in Andover, Hampshire, UK, founded by Andy Norman. Certified Retell Gold Partner.',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Andover',
+      addressRegion: 'Hampshire',
+      addressCountry: 'GB',
+    },
+    founder: {
+      '@type': 'Person',
+      '@id': 'https://www.antekautomation.com/#founder',
+      name: 'Andy Norman',
+    },
+    subOrganization: productOrganizations,
   };
 
   const breadcrumbSchema = {
@@ -162,6 +186,12 @@ export function Head() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutPageSchema) }}
+      />
+
+      {/* Organization Schema (same @id as the homepage node) */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
       />
 
       {/* Person Schema */}
