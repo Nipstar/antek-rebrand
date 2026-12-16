@@ -69,6 +69,16 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/services/ai-seo" className="text-body hover:text-coral transition-colors text-sm inline-block min-h-[36px] py-1.5">
+                  AI SEO
+                </a>
+              </li>
+              <li>
+                <a href="/services/geo" className="text-body hover:text-coral transition-colors text-sm inline-block min-h-[36px] py-1.5">
+                  GEO
+                </a>
+              </li>
+              <li>
                 <a href="/services/geo-audit" className="text-body hover:text-coral transition-colors text-sm inline-block min-h-[36px] py-1.5">
                   GEO Audit
                 </a>
