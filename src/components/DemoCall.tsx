@@ -215,7 +215,7 @@ export function DemoCall({ demo, page }: DemoCallProps) {
   const live = stage === 'live';
   return (
     <div className="flex-1 flex flex-col min-h-0">
-      <div className="flex-1 flex flex-col items-center justify-center text-center p-6 gap-5">
+      <div className="flex-1 overflow-y-auto flex flex-col items-center justify-center text-center p-6 gap-5">
         <div className="relative w-28 h-28 flex items-center justify-center" aria-hidden="true">
           {live && <div className={`absolute inset-0 border-2 rounded-full animate-pulse ${speaking ? 'border-coral' : 'border-sage'}`} />}
           <div className={`w-20 h-20 rounded-full border-2 border-ink flex items-center justify-center ${live ? (speaking ? 'bg-coral' : 'bg-sage') : stage === 'connecting' ? 'bg-muted' : 'bg-cream'}`}>
@@ -230,8 +230,8 @@ export function DemoCall({ demo, page }: DemoCallProps) {
             {stage === 'error' ? error : live ? 'Talk to it like a customer would.' : demo.blurb}
           </p>
         </div>
-      </div>
-      <div className="border-t-2 border-hairline p-4">
+        {/* Kept next to the text, not pinned to the bottom, where Safari's toolbar can cover it. */}
+        <div className="w-full max-w-xs">
         {live ? (
           <button type="button" onClick={end} className={BUTTON}><Phone className="w-4 h-4" />End call</button>
         ) : (
@@ -240,6 +240,7 @@ export function DemoCall({ demo, page }: DemoCallProps) {
           </button>
         )}
         <p className="text-xs text-muted text-center mt-3">Demo calls are recorded.</p>
+        </div>
       </div>
     </div>
   );

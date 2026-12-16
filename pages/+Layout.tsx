@@ -125,7 +125,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     }
   }, [embed])
 
-  if (embed) return <main className="min-h-screen bg-ink">{children}</main>
+  if (embed) return <main className="min-h-dvh bg-ink">{children}</main>
 
   if (bare) {
     return (

@@ -75,7 +75,7 @@ export function RetellDemoCards({
       onClick={() => setActive(null)}
     >
       <div
-        className="bg-ink border-2 border-coral shadow-brutal-chat w-full max-w-md h-[80vh] max-h-[680px] flex flex-col overflow-hidden"
+        className="bg-ink border-2 border-coral shadow-brutal-chat w-full max-w-md h-[80dvh] max-h-[680px] flex flex-col overflow-hidden"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
