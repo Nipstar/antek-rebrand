@@ -16,6 +16,22 @@ const BUTTON =
 const FIELD =
   'w-full bg-charcoal border-2 border-hairline focus:border-coral outline-none text-cream placeholder:text-muted px-3 py-2.5 text-base';
 
+const errorName = (err: unknown) => (err instanceof Error || err instanceof DOMException ? err.name : 'unknown');
+
+function micMessage(err: unknown): string {
+  switch (errorName(err)) {
+    case 'NotAllowedError':
+      return 'Your microphone is blocked for this page. Allow it in your browser settings, reload the page, then try again.';
+    case 'NotFoundError':
+      return 'We could not find a microphone on this device.';
+    case 'NotReadableError':
+    case 'AbortError':
+      return 'Another app is using your microphone. Close it, then try again.';
+    default:
+      return `We could not use your microphone. (${errorName(err)})`;
+  }
+}
+
 // One industry demo: talk to the live agent, then leave your details.
 // Used in the card modal on this site and on /demo/<slug>, which our other sites embed.
 export function DemoCall({ demo, page }: DemoCallProps) {
@@ -39,13 +55,19 @@ export function DemoCall({ demo, page }: DemoCallProps) {
   const start = async () => {
     setError('');
     setStage('connecting');
+    if (!navigator.mediaDevices?.getUserMedia || typeof RTCPeerConnection === 'undefined') {
+      setError('This browser window cannot use your microphone. Open this page in Safari or Chrome, then try again.');
+      setStage('error');
+      return;
+    }
+    // Ask for the microphone first, so a refusal gets a clear message and no call is started.
+    // Held until the call has its own stream: Safari can ask again if it is released early.
+    let mic: MediaStream;
     try {
-      // Ask for the microphone first, so a refusal gets a clear message and no call is started.
-      const mic = await navigator.mediaDevices.getUserMedia({ audio: true });
-      mic.getTracks().forEach((t) => t.stop());
-    } catch {
+      mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+    } catch (err) {
       if (!mounted.current) return;
-      setError('We need your microphone for this. Allow it in your browser, then try again.');
+      setError(micMessage(err));
       setStage('error');
       return;
     }
@@ -90,10 +112,14 @@ export function DemoCall({ demo, page }: DemoCallProps) {
       });
       // Closed while connecting: hang up rather than leave a call running.
       if (!mounted.current) client.stopCall();
-    } catch {
+    } catch (err) {
+      console.error('Demo call failed to start', err);
+      clientRef.current?.stopCall();
       if (!mounted.current) return;
-      setError('The demo could not start. Please try again.');
+      setError(`The demo could not start. Please try again. (${errorName(err)})`);
       setStage('error');
+    } finally {
+      mic.getTracks().forEach((t) => t.stop());
     }
   };
 
