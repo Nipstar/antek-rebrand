@@ -4,6 +4,7 @@ import { Card } from './Card';
 import { Icon } from './Icon';
 import { Container } from './Container';
 import { HeadlineBlock } from './HeadlineBlock';
+import { DemoCall } from './DemoCall';
 import { retellDemos, LOCATION_DEMO_INDUSTRIES, type RetellDemo } from '../data/retellDemos';
 
 interface RetellDemoCardsProps {
@@ -17,9 +18,8 @@ interface RetellDemoCardsProps {
   bare?: boolean;
 }
 
-// Industry demo "orbs" from Retell. Each card pops a modal with the live orb in an
-// iframe (asks for mic, then you can talk to the agent). If Retell ever blocks framing
-// on this domain, the "open in a new tab" fallback below the iframe always works.
+// Industry voice demos. Each card pops a modal where the visitor talks to the live
+// agent (DemoCall), then can leave their details when the call ends.
 export function RetellDemoCards({
   heading = <>Talk to a <span className="text-coral">Live AI Agent</span></>,
   subhead = 'Tap an industry and talk to a live AI voice agent right in your browser — the same kind we build for your business.',
@@ -68,14 +68,14 @@ export function RetellDemoCards({
     </div>
   );
 
-  // ── DEMO MODAL (Retell orb in an iframe + new-tab fallback) ──
+  // ── DEMO MODAL ──
   const modal = active && (
     <div
       className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4"
       onClick={() => setActive(null)}
     >
       <div
-        className="bg-ink border-2 border-coral shadow-brutal-chat w-full max-w-md h-[80vh] max-h-[680px] flex flex-col overflow-hidden"
+        className="bg-ink border-2 border-coral shadow-brutal-chat w-full max-w-md h-[80dvh] max-h-[680px] flex flex-col overflow-hidden"
         onClick={(e) => e.stopPropagation()}
         role="dialog"
         aria-modal="true"
@@ -95,24 +95,7 @@ export function RetellDemoCards({
           </button>
         </div>
 
-        <iframe
-          key={active.industry}
-          src={active.orbUrl}
-          title={`${active.label} AI voice demo`}
-          className="flex-1 w-full bg-ink"
-          allow="microphone; autoplay; clipboard-write; encrypted-media"
-        />
-
-        <div className="border-t-2 border-hairline bg-ink p-3 text-center">
-          <a
-            href={active.orbUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-sans font-bold uppercase text-xs text-cream underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors"
-          >
-            Demo not loading? Open in a new tab &rarr;
-          </a>
-        </div>
+        <DemoCall key={active.slug} demo={active} />
       </div>
     </div>
   );
