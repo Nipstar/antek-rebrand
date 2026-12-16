@@ -35,9 +35,12 @@ const BARE_ROUTES = new Set(['/free-ai-visibility-check'])
 export function Layout({ children }: { children: React.ReactNode }) {
   const pageContext = usePageContext()
   const bare = BARE_ROUTES.has(pageContext.urlPathname)
+  // Voice demos, embedded by our other sites: no chrome, trackers or cookie banner.
+  const embed = pageContext.urlPathname.startsWith('/demo/')
   const [chatbotReady, setChatbotReady] = useState(false)
 
   useEffect(() => {
+    if (embed) return
     const gtagId = import.meta.env.VITE_GOOGLE_ANALYTICS_ID
     if (gtagId) {
       // Loads GA with Consent Mode v2 default-denied. Safe to run on first visit;
@@ -78,12 +81,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
     }
     window.addEventListener('cookie-consent-change', onConsentChange)
     return () => window.removeEventListener('cookie-consent-change', onConsentChange)
-  }, [])
+  }, [embed])
 
   // Defer ChatbotWidget mount until browser is idle or after a short delay,
   // or on first user interaction (whichever comes first). This keeps the
   // chatbot JS off the critical path and improves LCP/TBT scores.
   useEffect(() => {
+    if (embed) return
     let cancelled = false
     const mount = () => {
       if (cancelled) return
@@ -119,7 +123,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
       if (idleId !== undefined && cic) cic(idleId)
       if (timeoutId !== undefined) window.clearTimeout(timeoutId)
     }
-  }, [])
+  }, [embed])
+
+  if (embed) return <main className="min-h-screen bg-ink">{children}</main>
 
   if (bare) {
     return (

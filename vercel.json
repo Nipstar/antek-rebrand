@@ -55,15 +55,33 @@
       ]
     },
     {
+      "source": "/((?!demo/).*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/demo/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self' https://aiforplumbers.co.uk https://www.aiforplumbers.co.uk https://aivoiceagentreceptionist.co.uk https://www.aivoiceagentreceptionist.co.uk https://aireceptionistforlawfirms.co.uk https://www.aireceptionistforlawfirms.co.uk https://aireceptionistforlocksmiths.co.uk https://www.aireceptionistforlocksmiths.co.uk"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         {
           "key": "X-Content-Type-Options",
           "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
         },
         {
           "key": "X-XSS-Protection",
