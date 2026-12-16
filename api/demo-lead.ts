@@ -102,7 +102,8 @@ export async function POST(request: Request): Promise<Response> {
           duration_ms: Math.max(call.duration_ms ?? 0, 10_000),
           transcript: call.transcript ?? '',
           public_log_url: call.public_log_url ?? '',
-          metadata: { source: 'demo page form', page },
+          // /demo/<slug>?from=smoke-test: logged by the workflow as a test, no alerts.
+          metadata: { source: page === 'smoke-test' ? 'demo page form smoke-test' : 'demo page form', page },
           call_analysis: {
             call_summary: 'Left their details on the demo page after trying the demo.',
             custom_analysis_data: {
