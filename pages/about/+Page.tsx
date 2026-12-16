@@ -263,7 +263,7 @@ export default function Page() {
                 <li><span className="font-bold text-cream">DUNS Number:</span> 235593033</li>
                 <li><span className="font-bold text-cream">Partnership:</span> Certified Retell Gold Partner</li>
                 <li><span className="font-bold text-cream">Membership:</span> Federation of Small Businesses (FSB)</li>
-                <li><span className="font-bold text-cream">Services:</span> AI Voice Agents, AI Chatbots, Workflow Automation</li>
+                <li><span className="font-bold text-cream">Services:</span> AI Receptionist, AI Voice Agents, AI Chatbots, Workflow Automation, AI SEO, Generative Engine Optimisation (GEO), Website Design</li>
                 <li><span className="font-bold text-cream">Areas Served:</span> UK-wide, headquartered in Hampshire</li>
               </ul>
             </div>
