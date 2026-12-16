@@ -5,6 +5,7 @@ import { Icon } from '../../src/components/Icon';
 import { Container } from '../../src/components/Container';
 import { HeadlineBlock } from '../../src/components/HeadlineBlock';
 import { ReviewsStrip } from '../../src/components/ReviewsStrip';
+import { partners } from '../../src/data/partners';
 import { products } from '../../src/data/products';
 
 export default function Page() {
@@ -22,7 +23,7 @@ export default function Page() {
                 AI automation built by someone who's spent 30+ years solving technology problems for businesses. Not a tech startup. A business that understands yours.
               </p>
               <p className="text-sm text-muted">
-                By Andy Norman, Founder | 30+ years in technology | Last updated March 2026
+                By Andy Norman, Founder | 30+ years in technology | Last updated December 2026
               </p>
             </div>
             <img
@@ -80,6 +81,50 @@ export default function Page() {
                   </p>
                 </Card>
               </a>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* Partners */}
+      <section id="partners" className="pb-20 md:pb-28 scroll-mt-24">
+        <Container>
+          <HeadlineBlock className="mb-10">
+            Our <span className="text-coral">Partners</span>
+          </HeadlineBlock>
+          <div className="grid md:grid-cols-2 gap-8 items-stretch">
+            {partners.map((partner) => (
+              <Card key={partner.name} className="h-full flex flex-col">
+                <h3 className="font-display font-extrabold text-2xl uppercase text-cream mb-1">
+                  {partner.logo ? (
+                    <img src={partner.logo} alt={partner.name} className="h-10 w-auto" loading="lazy" />
+                  ) : (
+                    partner.name
+                  )}
+                </h3>
+                <p className="text-sm font-bold text-coral mb-4">{partner.role}</p>
+                <p className="text-body leading-relaxed mb-6">{partner.description}</p>
+                <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-cream">
+                  {partner.more && (
+                    <a href={partner.more.href} className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">
+                      {partner.more.label}
+                    </a>
+                  )}
+                  <a
+                    href={partner.url}
+                    target="_blank"
+                    rel={partner.referral ? 'sponsored noopener' : 'noopener noreferrer'}
+                    className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors"
+                  >
+                    {partner.linkLabel}
+                  </a>
+                </div>
+                {partner.referral && (
+                  <p className="text-xs text-muted mt-4">
+                    {partner.name} and Antek pay each other a fee for customers we refer.
+                  </p>
+                )}
+              </Card>
             ))}
           </div>
         </Container>
@@ -193,19 +238,11 @@ export default function Page() {
 
           <div className="space-y-8">
             <Card>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div>
-                  <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">Certified Retell Gold Partner</h3>
-                  <p className="text-body text-sm leading-relaxed">
-                    Retell AI is the platform behind our voice agents. As a certified partner, we have direct access to their engineering team, early access to new features, and proven expertise in building production-grade voice AI. This isn't a side project — it's our core technology partnership.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">FSB Member</h3>
-                  <p className="text-body text-sm leading-relaxed">
-                    We're members of the Federation of Small Businesses because we are one. We understand the constraints, the budgets, and the reality of running a small business in the UK. Our solutions are built with that reality in mind.
-                  </p>
-                </div>
+              <div>
+                <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">FSB Member</h3>
+                <p className="text-body text-sm leading-relaxed">
+                  We're members of the Federation of Small Businesses because we are one. We understand the constraints, the budgets, and the reality of running a small business in the UK. Our solutions are built with that reality in mind.
+                </p>
               </div>
             </Card>
 

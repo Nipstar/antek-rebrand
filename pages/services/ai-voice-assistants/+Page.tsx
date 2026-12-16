@@ -8,6 +8,7 @@ import { QuickRecap } from '../../../src/components/QuickRecap'
 import { ResourcesCompliance } from '../../../src/components/ResourcesCompliance'
 import { RetellDemoCards } from '../../../src/components/RetellDemoCards'
 import { ReviewsStrip } from '../../../src/components/ReviewsStrip'
+import { MANDALAI_URL } from '../../../src/data/partners'
 import { PRICE_TEXT } from '../../../src/data/pricing'
 
 const LINK = 'underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors'
@@ -41,6 +42,22 @@ const JOBS = [
   {
     title: 'Overflow and after-hours',
     body: "It sits alongside your existing phone team and picks up the overflow at peak and the calls after everyone's gone home. You stop paying for round-the-clock cover you don't need.",
+  },
+]
+
+// Speed to lead with Yantra Workbench (Mandalai), in the order it happens.
+const YANTRA_STEPS = [
+  {
+    title: 'The enquiry lands',
+    body: 'Someone fills in your website form and agrees to a call back. Yantra picks it up straight away.',
+  },
+  {
+    title: 'We ring them back',
+    body: 'An Antek voice agent calls within minutes, inside your calling hours. It asks for them by name, finds out what they need and agrees a time to speak.',
+  },
+  {
+    title: 'You see the result',
+    body: 'The outcome and a summary of the call go back into Yantra, so whoever follows up knows what was said.',
   },
 ]
 
@@ -152,6 +169,41 @@ export default function Page() {
               You can't sit by the phone 24/7. It can.
             </p>
           </div>
+        </Container>
+      </section>
+
+      {/* Yantra Workbench (Mandalai partnership) */}
+      <section id="yantra-workbench" className="pb-20 md:pb-28 scroll-mt-24">
+        <Container>
+          <HeadlineBlock className="mb-6">
+            Speed to lead with <span className="text-coral">Yantra Workbench</span>
+          </HeadlineBlock>
+          <p className="text-lg text-body leading-normal mb-10 max-w-[65ch]">
+            Yantra Workbench, from our partner{' '}
+            <a href="/about#partners" className={LINK}>Mandalai</a>, gives a small business one home for its AI tools: a daily brief, CRM, marketing, accounts and a searchable store of its own knowledge. Add an Antek voice agent and it rings your new enquiries back too.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mb-10">
+            {YANTRA_STEPS.map((step, i) => (
+              <Card key={step.title} className="h-full">
+                <Icon letter={`0${i + 1}`} size="md" mono />
+                <h3 className="font-display font-extrabold text-lg uppercase text-cream mt-4 mb-3">{step.title}</h3>
+                <p className="text-body text-sm leading-relaxed">{step.body}</p>
+              </Card>
+            ))}
+          </div>
+          <div className="space-y-4 text-body leading-relaxed max-w-[65ch] mb-8">
+            <p>
+              <span className="font-bold text-cream">Who does what:</span> Mandalai supplies and supports Yantra. We build, test and look after the voice agent.
+            </p>
+            <p>
+              <span className="font-bold text-cream">Where your data goes:</span> Yantra runs on your own hardware. The calls and texts don&rsquo;t: they go through Retell AI and Twilio, the services behind our voice agents.
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a href="/contact"><Button>Talk to us about speed to lead</Button></a>
+            <a href={MANDALAI_URL} target="_blank" rel="sponsored noopener"><Button variant="secondary">See Yantra</Button></a>
+          </div>
+          <p className="text-xs text-muted mt-4">Mandalai and Antek pay each other a fee for customers we refer.</p>
         </Container>
       </section>
 
