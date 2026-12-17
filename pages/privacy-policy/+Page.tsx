@@ -37,6 +37,7 @@ export default function Page() {
               <li><strong>Contact Form Data:</strong> Name, business name, email, phone number, and messages when you submit a contact form</li>
               <li><strong>Chatbot Interactions:</strong> Messages exchanged with our AI chatbot, session IDs, and timestamps</li>
               <li><strong>Voice Agent Interactions:</strong> Call recordings and transcripts when you interact with our AI voice agents</li>
+              <li><strong>Call-back Requests:</strong> If you ask us to ring you back, our AI assistant calls the number you give. The call is recorded and transcribed, and we keep it with your name, business, email, number and message. If you miss the call, we send you one text. We do this on the basis of your consent.</li>
               <li><strong>Website Usage:</strong> IP address, browser type, pages visited, time spent on pages, and referrer information</li>
               <li><strong>Cookies:</strong> Session cookies and tracking cookies for analytics and user preferences</li>
               <li><strong>Voluntary Information:</strong> Any additional information you choose to provide to us</li>
@@ -99,7 +100,7 @@ export default function Page() {
             </p>
             <ul className="list-disc list-inside space-y-2 leading-relaxed">
               <li>Contact form submissions: Up to 3 years for business records</li>
-              <li>Call recordings: 90 days, then permanently deleted</li>
+              <li>Call recordings and call transcripts: 90 days, then permanently deleted</li>
               <li>Chat transcripts and chatbot session data: Up to 12 months</li>
               <li>Analytics data: Up to 26 months</li>
               <li>Marketing communications: Until you unsubscribe</li>
