@@ -1,5 +1,6 @@
 import { useState, lazy, Suspense } from 'react'
 import { Button } from '../../../src/components/Button'
+import { CallbackForm } from '../../../src/components/CallbackForm'
 import { Card } from '../../../src/components/Card'
 import { Icon } from '../../../src/components/Icon'
 import { Container } from '../../../src/components/Container'
@@ -56,6 +57,9 @@ export default function Page() {
             <HeadlineBlock as="h1" kicker="AI VOICE AGENTS • UK">
               Your leads go cold in minutes. <span className="text-coral">Your AI calls them back in seconds.</span>
             </HeadlineBlock>
+            <a href="#speed-to-lead" className="inline-block mt-6">
+              <Button variant="secondary">Get a Call Back in Seconds</Button>
+            </a>
             <p className="text-xl text-body leading-normal mb-4 mt-6 max-w-[60ch]">
               Speed-to-lead callbacks, lead qualifying, appointment reminders and customer service. Inbound and outbound, around the clock. This is voice AI doing the whole job, not just answering the phone.
             </p>
@@ -135,7 +139,7 @@ export default function Page() {
       </section>
 
       {/* Spotlight: speed to lead */}
-      <section className="py-20 md:py-28">
+      <section id="speed-to-lead" className="py-20 md:py-28 scroll-mt-20">
         <Container>
           <HeadlineBlock className="mb-8">
             Spotlight: <span className="text-coral">speed to lead.</span>
@@ -152,6 +156,7 @@ export default function Page() {
               You can't sit by the phone 24/7. It can.
             </p>
           </div>
+          <CallbackForm />
         </Container>
       </section>
 
