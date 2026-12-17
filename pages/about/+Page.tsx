@@ -97,7 +97,9 @@ export default function Page() {
               <Card key={partner.name} className="h-full flex flex-col">
                 <h3 className="font-display font-extrabold text-2xl uppercase text-cream mb-1">
                   {partner.logo ? (
-                    <img src={partner.logo} alt={partner.name} className="h-10 w-auto" loading="lazy" />
+                    <a href={partner.url} target="_blank" rel={partner.referral ? 'sponsored noopener' : 'noopener noreferrer'}>
+                      <img src={partner.logo} alt={partner.name} width={600} height={400} className="h-24 w-auto" loading="lazy" />
+                    </a>
                   ) : (
                     partner.name
                   )}

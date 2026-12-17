@@ -180,7 +180,7 @@ export default function Page() {
           </HeadlineBlock>
           <p className="text-lg text-body leading-normal mb-10 max-w-[65ch]">
             Yantra Workbench, from our partner{' '}
-            <a href="/about#partners" className={LINK}>Mandalai</a>, gives a small business one home for its AI tools: a daily brief, CRM, marketing, accounts and a searchable store of its own knowledge. Add an Antek voice agent and it rings your new enquiries back too.
+            <a href="/about#partners" className={LINK}>Mandalai</a>, is practical AI for small businesses: its AI agents find companies that fit what you sell, the people to talk to there and how to reach them, then they help you write to them. Add an Antek voice agent and it rings your new enquiries back too.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mb-10">
             {YANTRA_STEPS.map((step, i) => (

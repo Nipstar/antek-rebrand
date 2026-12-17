@@ -19,9 +19,10 @@ export const partners: Partner[] = [
     name: 'Mandalai',
     role: 'Speed to lead partner',
     url: MANDALAI_URL,
+    logo: '/mandalai-logo.svg',
     linkLabel: 'Visit Mandalai',
     description:
-      'Mandalai, in Poole, builds practical AI tools for small businesses that run on the customer’s own hardware. We work together on speed to lead: their Yantra Workbench picks up a new website enquiry, and an Antek voice agent rings the person back within minutes.',
+      'Mandalai, in Poole: practical AI for small businesses. Find new customers the easy way. Yantra’s AI agents find companies that fit what you sell, the people to talk to there and how to reach them, then they help you write to them. Yantra runs on your own hardware, so your Yantra data stays yours. We work together on speed to lead: Yantra picks up a new website enquiry, and an Antek voice agent rings the person back within minutes.',
     more: { href: '/services/ai-voice-assistants#yantra-workbench', label: 'How it works with Yantra' },
     referral: true,
   },
