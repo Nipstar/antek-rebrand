@@ -12,7 +12,7 @@ export interface Partner {
   referral?: boolean;
 }
 
-export const MANDALAI_URL = 'https://mandalai.ai/';
+export const MANDALAI_URL = 'https://mandalai.ai/walkthroughs/?v=demonstration';
 
 export const partners: Partner[] = [
   {
