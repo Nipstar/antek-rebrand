@@ -107,7 +107,7 @@ export function Head() {
                 name: 'How much does an AI chatbot cost?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: `From ${PRICE_TEXT.chatbotMonthly} with ${PRICE_TEXT.chatbotSetup}. See full pricing — no hidden fees.`,
+                  text: `From ${PRICE_TEXT.chatbotMonthly} with ${PRICE_TEXT.chatbotSetup}, depending on what you want it connected to. See full pricing — no hidden fees.`,
                 },
               },
               {

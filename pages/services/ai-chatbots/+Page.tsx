@@ -31,7 +31,7 @@ export default function Page() {
               Not a generic FAQ widget. An AI trained on your services, prices, and availability that captures leads and books appointments around the clock.
             </p>
             <p className="text-lg text-body leading-normal mb-4 max-w-[60ch]">
-              Antek Automation&rsquo;s AI chatbot for small business websites answers your visitors 24/7, captures their details and books appointments into your calendar. It&rsquo;s trained on your own services, prices and availability, built for UK businesses, and costs {PRICE_TEXT.chatbotMonthly} plus {PRICE_TEXT.chatbotSetup}, with unlimited conversations. It&rsquo;s installed within 24&ndash;48 hours.
+              Antek Automation&rsquo;s AI chatbot for small business websites answers your visitors 24/7, captures their details and books appointments into your calendar. It&rsquo;s trained on your own services, prices and availability, built for UK businesses, and costs {PRICE_TEXT.chatbotMonthly} plus {PRICE_TEXT.chatbotSetup}, depending on what you want it connected to, with unlimited conversations. It&rsquo;s installed within 24&ndash;48 hours.
             </p>
             <p className="text-body leading-normal mb-4 max-w-[60ch]">
               Want the phone covered too? See our <a href="/ai-receptionist" className={LINK}>AI receptionist</a>.
@@ -273,7 +273,7 @@ export default function Page() {
                 <span className="text-coral text-2xl group-open:rotate-45 transition-transform">+</span>
               </summary>
               <div className="px-6 pb-6 text-body leading-relaxed border-t border-hairline pt-4">
-                From {PRICE_TEXT.chatbotMonthly} with {PRICE_TEXT.chatbotSetup}. <a href="/pricing#ai-chatbot" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">See full pricing</a> — no hidden fees.
+                From {PRICE_TEXT.chatbotMonthly} with {PRICE_TEXT.chatbotSetup}, depending on what you want it connected to. <a href="/pricing#ai-chatbot" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">See full pricing</a> — no hidden fees.
               </div>
             </details>
 
