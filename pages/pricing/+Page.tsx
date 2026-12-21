@@ -27,7 +27,7 @@ export default function Page() {
               Transparent Pricing for <span className="text-coral">AI Automation</span>
             </HeadlineBlock>
             <p className="text-xl text-body leading-normal mb-8 mt-6 max-w-[60ch]">
-              Fixed monthly plans for voice AI and chatbots. One-off projects for workflow automation and GEO audits. Voice plans start with 120 call minutes included. Chatbot conversations are unlimited. No hidden fees.
+              Fixed monthly plans for voice AI and chatbots. One-off projects for workflow automation and GEO audits. Voice plans start with 120 call minutes included. Chatbot plans include {PRICES.chatbot.conversations} conversations a month. No hidden fees.
             </p>
             <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
               Antek Automation&rsquo;s pricing for UK businesses: an AI receptionist from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, an AI chatbot at {PRICE_TEXT.chatbotMonthly}, workflow automation {PRICE_TEXT.workflowFrom} per project and GEO audits from {PRICE_TEXT.geoQuickCheck}. Monthly plans roll month to month with {PRICES.noticeDays} days&rsquo; notice. Based in Andover, Hampshire, and a Certified Retell Gold Partner.
@@ -132,6 +132,7 @@ export default function Page() {
               billingLabel="per month, rolling monthly"
               bullets={[
                 'Installed on your website within 24–48 hours',
+                `${PRICES.chatbot.conversations} conversations a month included (one conversation is one chat session); busier sites are quoted`,
                 'Trained on your services, pricing, availability, and tone',
                 'Answers questions, captures lead details naturally in conversation',
                 'Books appointments directly into your calendar',

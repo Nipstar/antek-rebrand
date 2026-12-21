@@ -31,7 +31,7 @@ export default function Page() {
               Not a generic FAQ widget. An AI trained on your services, prices, and availability that captures leads and books appointments around the clock.
             </p>
             <p className="text-lg text-body leading-normal mb-4 max-w-[60ch]">
-              Antek Automation&rsquo;s AI chatbot for small business websites answers your visitors 24/7, captures their details and books appointments into your calendar. It&rsquo;s trained on your own services, prices and availability, built for UK businesses, and costs {PRICE_TEXT.chatbotMonthly} plus {PRICE_TEXT.chatbotSetup}, depending on what you want it connected to, with unlimited conversations. It&rsquo;s installed within 24&ndash;48 hours.
+              Antek Automation&rsquo;s AI chatbot for small business websites answers your visitors 24/7, captures their details and books appointments into your calendar. It&rsquo;s trained on your own services, prices and availability, built for UK businesses, and costs {PRICE_TEXT.chatbotMonthly} plus {PRICE_TEXT.chatbotSetup}, depending on what you want it connected to, with {PRICE_TEXT.chatbotConversations}. It&rsquo;s installed within 24&ndash;48 hours.
             </p>
             <p className="text-body leading-normal mb-4 max-w-[60ch]">
               Want the phone covered too? See our <a href="/ai-receptionist" className={LINK}>AI receptionist</a>.
