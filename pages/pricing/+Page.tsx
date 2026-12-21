@@ -48,6 +48,9 @@ export default function Page() {
             Four products. All priced for UK small businesses. All ready to go live within days, not months.
           </p>
           <PricingComparisonTable />
+          <p className="text-lg text-body leading-normal mt-10 max-w-[65ch]">
+            Want to see how these prices sit against other firms? Read our <a href="https://blog.antekautomation.com/7-best-ai-automation-agencies-in-the-uk-2026/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">comparison of the best AI automation agencies in the UK</a>.
+          </p>
         </Container>
       </section>
 
