@@ -3,18 +3,18 @@ import { PRICE_TEXT } from '../../../src/data/pricing'
 export function Head() {
   return (
     <>
-      <title>AI Chatbots for UK Business | Antek Automation</title>
+      <title>AI Chatbot for Your Website | UK Small Businesses | Antek</title>
       <meta
         name="description"
-        content="Custom-trained AI chatbots that answer customer questions, capture leads & book appointments on your website 24/7. Works on any platform. Try a live demo."
+        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
       />
       <link rel="canonical" href="https://www.antekautomation.com/services/ai-chatbots" />
 
       {/* Open Graph */}
-      <meta property="og:title" content="AI Chatbots for UK Business | Antek Automation" />
+      <meta property="og:title" content="AI Chatbot for Your Website | UK Small Businesses | Antek" />
       <meta
         property="og:description"
-        content="Custom-trained AI chatbots that answer customer questions, capture leads & book appointments on your website 24/7. Works on any platform. Try a live demo."
+        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
       />
       <meta property="og:url" content="https://www.antekautomation.com/services/ai-chatbots" />
       <meta property="og:type" content="website" />
@@ -22,10 +22,10 @@ export function Head() {
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="AI Chatbots for UK Business | Antek Automation" />
+      <meta name="twitter:title" content="AI Chatbot for Your Website | UK Small Businesses | Antek" />
       <meta
         name="twitter:description"
-        content="Custom-trained AI chatbots that answer customer questions, capture leads & book appointments on your website 24/7. Works on any platform. Try a live demo."
+        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
       />
 
       {/* BreadcrumbList Schema */}
@@ -153,7 +153,7 @@ export function Head() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'WebPage',
-            name: 'AI Chatbots for UK Businesses',
+            name: 'AI Chatbot for Your Website',
             url: 'https://www.antekautomation.com/services/ai-chatbots',
             author: {
               '@type': 'Person',
