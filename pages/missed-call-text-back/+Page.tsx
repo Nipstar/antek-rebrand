@@ -171,7 +171,7 @@ export default function Page() {
           </HeadlineBlock>
           <div className="space-y-6 text-lg text-body leading-normal max-w-[65ch] mb-10">
             <p>
-              There is no separate text back fee. It is part of the AI receptionist plans, set up for you.
+              Text back is included with every AI receptionist plan at no extra cost, set up for you.
             </p>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
@@ -197,10 +197,31 @@ export default function Page() {
         </Container>
       </section>
 
+      {/* ── TEXT BACK ON ITS OWN ── */}
+      <section id="standalone" className="py-20 md:py-28 border-b border-hairline">
+        <Container>
+          <HeadlineBlock className="mb-8">
+            Just Want Text Back <span className="text-coral">on Its Own?</span>
+          </HeadlineBlock>
+          <div className="space-y-6 text-lg text-body leading-normal max-w-[65ch] mb-10">
+            <p>
+              You do not have to take the AI receptionist to get it. If all you want is a text going out to every missed caller, we can set that up as a separate service on your existing number.
+            </p>
+            <p>
+              The price depends on your call volume and how you want replies handled, so we quote it after a short call. Tell us roughly how many calls you miss in a week and we will give you a fixed monthly figure.
+            </p>
+          </div>
+          <Button variant="primary" onClick={() => openBookingPopup('text-back-standalone')}>
+            Talk to us about text back only
+          </Button>
+        </Container>
+      </section>
+
       <QuickRecap items={[
         'Missed call text back: every caller you could not answer gets a text within seconds',
         'They reply by text, so the enquiry stays with you instead of going to the next business',
         'Set up for you, on your existing number, with the message written around your business',
+        'Available on its own as a separate service, quoted after a short call',
         `Included with the AI receptionist from ${PRICE_TEXT.receptionistMonthly}, no separate text back fee: <a href="/pricing#ai-receptionist" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
         `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell Gold Partner based in Andover, Hampshire`,
       ]} />

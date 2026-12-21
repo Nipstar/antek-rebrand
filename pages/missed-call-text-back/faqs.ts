@@ -10,7 +10,7 @@ export const faqs: { q: string; a: string; links?: InlineLink[] }[] = [
   },
   {
     q: 'How much does missed call text back cost?',
-    a: `It is part of our AI receptionist plans rather than a separate product: from ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} minutes included, ${PRICE_TEXT.receptionistOverage}, plus ${PRICE_TEXT.receptionistSetup}. There is no separate text back fee.`,
+    a: `It is included with our AI receptionist plans at no extra cost: from ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} minutes included, ${PRICE_TEXT.receptionistOverage}, plus ${PRICE_TEXT.receptionistSetup}. If you only want text back, we can set it up on its own and quote a fixed monthly price after a short call.`,
     links: [{ text: 'AI receptionist plans', href: '/pricing#ai-receptionist' }],
   },
   {
@@ -23,7 +23,7 @@ export const faqs: { q: string; a: string; links?: InlineLink[] }[] = [
   },
   {
     q: 'Is missed call text back enough, or do I need the AI receptionist?',
-    a: 'Text back recovers callers who are happy to text. Callers with an urgent job usually want to speak to someone, which is where the AI receptionist comes in: it answers the call, takes the details and books the job. Most businesses use both together.',
+    a: 'Text back recovers callers who are happy to text. Callers with an urgent job usually want to speak to someone, which is where the AI receptionist comes in: it answers the call, takes the details and books the job. Most businesses use both together, but text back is available on its own if that is all you need.',
     links: [{ text: 'AI receptionist', href: '/ai-receptionist' }],
   },
   {

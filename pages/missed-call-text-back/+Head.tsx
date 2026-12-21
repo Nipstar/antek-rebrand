@@ -22,7 +22,7 @@ export function Head() {
     '@type': 'Service',
     '@id': `${canonical}#service`,
     name: 'Missed Call Text Back',
-    description: `Missed call text back for UK businesses. When a call goes unanswered the caller gets a text straight away and can reply by text. Included with the AI receptionist, from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
+    description: `Missed call text back for UK businesses. When a call goes unanswered the caller gets a text straight away and can reply by text. Included with the AI receptionist, from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}, or available as a separate service.`,
     provider: { '@id': 'https://www.antekautomation.com/#organization' },
     serviceType: 'Missed Call Text Back',
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
