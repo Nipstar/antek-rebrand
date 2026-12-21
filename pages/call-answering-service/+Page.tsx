@@ -21,6 +21,15 @@ const VoiceChat = lazy(() =>
 
 const LINK = 'underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors'
 
+const CALL_TYPES = [
+  { h: 'New enquiries', b: 'It asks what the caller needs, takes their details and checks the things you would check, so you know which leads to ring first.' },
+  { h: 'Bookings', b: 'It offers the times you have free and puts the appointment straight into your calendar.' },
+  { h: 'Calls you miss', b: 'When you are on a job or on another call, it picks up instead of voicemail.' },
+  { h: 'Evenings and weekends', b: 'It answers after you have finished for the day and flags anything urgent so you see it first.' },
+  { h: 'Routine questions', b: 'Opening hours, areas covered, what you do and do not do: answered from what you have told it about your business.' },
+  { h: 'Messages', b: 'When a caller needs you in person, it takes a proper message and sends it to you with a summary of the call.' },
+]
+
 export default function Page() {
   const [isVoiceChatOpen, setIsVoiceChatOpen] = useState(false)
   const industries = getAllIndustries()
@@ -31,14 +40,14 @@ export default function Page() {
       <section className="bg-ink border-b border-hairline">
         <Container className="py-20 md:py-28">
           <div className="max-w-4xl">
-            <HeadlineBlock as="h1" kicker={<>CALL ANSWERING SERVICE &bull; UK</>}>
+            <HeadlineBlock as="h1" kicker={<>CALL ANSWERING SERVICE &bull; TELEPHONE ANSWERING &bull; UK</>}>
               AI Call Answering Service <span className="text-coral">for UK Businesses</span>
             </HeadlineBlock>
             <p className="font-display font-extrabold uppercase text-cream text-[clamp(1.5rem,3vw,2rem)] leading-[0.95] tracking-[-0.01em] mt-6 max-w-[40ch]">
-              A virtual receptionist that never takes a day off, <span className="text-coral">from {PRICE_TEXT.receptionistMonthly}.</span>
+              Telephone answering that never takes a day off, <span className="text-coral">from {PRICE_TEXT.receptionistMonthly}.</span>
             </p>
             <p className="text-lg md:text-xl text-body leading-normal mb-8 mt-6 max-w-[60ch]">
-              Antek Automation&rsquo;s AI call answering service answers every call to your business 24/7, captures the caller&rsquo;s details and books appointments into your calendar. It&rsquo;s built for UK trades and service businesses, costs from {PRICE_TEXT.receptionistMonthly} plus setup, and can be live within 24&ndash;48 hours.
+              Antek Automation&rsquo;s AI call answering service is a telephone answering service for UK businesses: it answers every call 24/7, captures the caller&rsquo;s details and books appointments into your calendar. It&rsquo;s built for trades and service businesses, costs from {PRICE_TEXT.receptionistMonthly} plus setup, and can be live within 24&ndash;48 hours.
             </p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <a href="#demo">
@@ -75,7 +84,33 @@ export default function Page() {
             <p>
               If a caller needs a person, it takes a message or passes the call on. It won&rsquo;t pretend to be human if someone asks. For the full product detail, see our <a href="/ai-receptionist" className={LINK}>AI receptionist</a> page.
             </p>
+            <p>
+              Some people call this a telephone answering service, some a <a href="/virtual-receptionist" className={LINK}>virtual receptionist</a>. The job is the same: your phone gets answered when you can&rsquo;t answer it.
+            </p>
           </div>
+        </Container>
+      </section>
+
+      {/* ── CALLS IT HANDLES ── */}
+      <section className="bg-ink border-b border-hairline py-20 md:py-28">
+        <Container>
+          <HeadlineBlock className="mb-6">
+            The Calls It <span className="text-coral">Answers for You</span>
+          </HeadlineBlock>
+          <p className="text-lg text-body mb-12 max-w-[65ch]">
+            You decide when calls come to it: every call, only the ones you miss, or only outside your working hours.
+          </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            {CALL_TYPES.map((c) => (
+              <Card key={c.h} className="bg-charcoal h-full !p-6 md:!p-8">
+                <h3 className="font-display font-extrabold text-lg uppercase text-cream mb-3">{c.h}</h3>
+                <p className="text-body leading-normal">{c.b}</p>
+              </Card>
+            ))}
+          </div>
+          <p className="text-body leading-normal mt-10 max-w-[65ch]">
+            Every plan also includes <a href="/missed-call-text-back" className={LINK}>missed call text back</a>, and evenings and weekends are covered at no extra cost: see <a href="/out-of-hours-call-answering" className={LINK}>out of hours call answering</a>.
+          </p>
         </Container>
       </section>
 
@@ -183,7 +218,7 @@ export default function Page() {
 
       <QuickRecap items={[
         'An AI call answering service for UK businesses: every call answered 24/7, details captured, appointments booked',
-        'An AI answering service, not a human call centre — it answers several calls at once and follows your screening questions every time',
+        'An AI answering service, not a human call centre: it answers several calls at once and follows your screening questions every time',
         `From ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} minutes included, ${PRICE_TEXT.receptionistOverage}, ${PRICE_TEXT.receptionistSetup} — <a href="/pricing#ai-receptionist" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
         `Live within ${PRICES.receptionist.goLive}; built by Antek Automation, a Certified Retell Gold Partner based in Andover, Hampshire`,
         'Evenings, weekends and bank holidays covered — <a href="/out-of-hours-call-answering" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">out of hours call answering</a>',
