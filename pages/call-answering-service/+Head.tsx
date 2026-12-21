@@ -2,9 +2,9 @@ import { PRICES, PRICE_TEXT } from '../../src/data/pricing'
 import { faqs } from './faqs'
 
 export function Head() {
-  const title = 'AI Call Answering & Virtual Receptionist UK | £97/mo'
+  const title = 'Call Answering Service UK | Telephone Answering £97/mo'
   const description =
-    'A UK call answering service run by AI: every call answered 24/7, details captured, appointments booked. A virtual receptionist from £97/month.'
+    'A UK call answering service run by AI: every call answered 24/7, details captured and appointments booked. Telephone answering from £97/month.'
   const canonical = 'https://www.antekautomation.com/call-answering-service'
 
   const breadcrumbSchema = {
@@ -22,7 +22,7 @@ export function Head() {
     '@type': 'Service',
     '@id': `${canonical}#service`,
     name: 'AI Call Answering Service',
-    description: `AI call answering service and virtual receptionist for UK businesses. Answers every call 24/7, captures caller details and books appointments. From ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
+    description: `AI call answering and telephone answering service for UK businesses. Answers every call 24/7, captures caller details and books appointments. From ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
     provider: { '@id': 'https://www.antekautomation.com/#organization' },
     serviceType: 'Call Answering Service',
     areaServed: { '@type': 'Country', name: 'United Kingdom' },

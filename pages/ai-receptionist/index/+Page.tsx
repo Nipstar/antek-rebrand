@@ -143,7 +143,7 @@ export default function Page() {
               A human virtual receptionist or answering service puts a person on your line. That works until they&rsquo;re busy with another caller, and most charge by the call or the minute.
             </p>
             <p className="text-lg text-body leading-normal">
-              An AI receptionist answers every call at once, 24/7, and books the appointment itself. Voicemail is free, but it captures maybe 20% of callers. Comparing options? Our <a href="/call-answering-service" className={LINK}>call answering service</a> page goes through it in more detail. Every plan also includes <a href="/missed-call-text-back" className={LINK}>missed call text back</a>, so a caller who hangs up early still gets a text.
+              An AI receptionist answers every call at once, 24/7, and books the appointment itself. Voicemail is free, but it captures maybe 20% of callers. Comparing options? Our <a href="/call-answering-service" className={LINK}>call answering service</a> page goes through it in more detail, and our <a href="/virtual-receptionist" className={LINK}>virtual receptionist</a> page covers AI against a human receptionist. Every plan also includes <a href="/missed-call-text-back" className={LINK}>missed call text back</a>, so a caller who hangs up early still gets a text.
             </p>
           </div>
           <AnsweringComparisonTable />

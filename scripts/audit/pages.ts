@@ -13,6 +13,7 @@ export const pages: string[] = [
   '/call-answering-service',
   '/out-of-hours-call-answering',
   '/missed-call-text-back',
+  '/virtual-receptionist',
   '/locations/southampton',
   '/locations/basingstoke',
   '/locations/winchester',
