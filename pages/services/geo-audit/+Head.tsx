@@ -198,6 +198,14 @@ export function Head() {
                   text: "We’ve priced this for small businesses and SMBs — sole traders through to companies with up to 50 staff. If you’re spending money on Google Ads or SEO but haven’t thought about AI search yet, this is for you.",
                 },
               },
+              {
+                '@type': 'Question',
+                name: 'Is a GEO audit a one-time thing or ongoing work?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'Both, in sequence. The audit is a one-off snapshot of where you stand today. Fixing the issues found is also a defined project. But maintaining and growing your AI visibility is ongoing — because AI models update, competitors don’t stand still, and the content patterns that get cited evolve over time. Most clients do an audit first, then move to a monthly retainer once the foundations are in place. You won’t see meaningful results from a one-off fix after 6 months unless someone is actively maintaining it.',
+                },
+              },
             ],
           }),
         }}

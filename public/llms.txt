@@ -5,7 +5,7 @@
 ## Services
 
 - [AI Voice Agents](https://www.antekautomation.com/services/ai-voice-assistants): Custom AI voice agents that work inbound and outbound — answer calls in a natural voice, and call new leads back in seconds, qualify them, confirm appointments and chase follow-ups. 24/7. From £97/month + setup from £497. Certified Retell Gold Partner.
-- [AI Chatbots](https://www.antekautomation.com/services/ai-chatbots): Custom-trained website chatbots that answer questions, capture leads, book appointments, and qualify prospects. Handles ~80% of conversations autonomously. From £57/month + £297 setup.
+- [AI Chatbots](https://www.antekautomation.com/services/ai-chatbots): Custom-trained website chatbots that answer questions, capture leads, book appointments, and qualify prospects. Handles ~80% of conversations autonomously. From £57/month + setup from £297, with 500 conversations a month included.
 - [Workflow Automation](https://www.antekautomation.com/services/workflow-automation): Business process automation built on n8n (open source) connecting 400+ tools including Google Workspace, Xero, Stripe, HubSpot, Slack, and WhatsApp. One-off projects from £250. Saves 10-20 hours/week.
 - [Generative Engine Optimisation Agency](https://www.antekautomation.com/services/geo): UK GEO agency — citability optimisation, schema, llms.txt, entity building and AI answer monitoring to get businesses cited by ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews. Free AI Visibility Check; full GEO Audit £247.
 - [AI SEO Agency](https://www.antekautomation.com/services/ai-seo): AI SEO services for UK businesses — Google rankings and AI answer visibility together. AI-assisted content strategy, technical SEO, AI Overview optimisation. Free AI Visibility Check.

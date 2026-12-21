@@ -14,6 +14,7 @@ export const PRICES = {
   chatbot: {
     monthly: 57,
     setupFrom: 297,
+    conversations: 500,
     goLive: '24–48 hours',
   },
   workflow: {
@@ -47,6 +48,7 @@ export const PRICE_TEXT = {
   receptionistOverage: `£${PRICES.receptionist.overagePerMin.toFixed(2)}/min over`,
   chatbotMonthly: `${gbp(PRICES.chatbot.monthly)}/month`,
   chatbotSetup: `setup from ${gbp(PRICES.chatbot.setupFrom)}`,
+  chatbotConversations: `${PRICES.chatbot.conversations} conversations a month included`,
   workflowFrom: `from ${gbp(PRICES.workflow.from)}`,
   geoQuickCheck: gbp(PRICES.geo.quickCheck),
   geoFullAudit: gbp(PRICES.geo.fullAudit),
