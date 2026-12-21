@@ -54,6 +54,11 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/missed-call-text-back" className="text-body hover:text-coral transition-colors text-sm inline-block min-h-[36px] py-1.5">
+                  Missed Call Text Back
+                </a>
+              </li>
+              <li>
                 <a href="/services/ai-chatbots" className="text-body hover:text-coral transition-colors text-sm inline-block min-h-[36px] py-1.5">
                   AI Chatbots
                 </a>

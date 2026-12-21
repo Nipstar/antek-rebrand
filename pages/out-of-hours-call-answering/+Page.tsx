@@ -180,7 +180,7 @@ export default function Page() {
               </li>
             </ul>
             <p>
-              Want daytime overflow covered too? See our <a href="/call-answering-service" className={LINK}>call answering service</a>, or the full <a href="/pricing#ai-receptionist" className={LINK}>AI receptionist pricing</a>.
+              Want daytime overflow covered too? See our <a href="/call-answering-service" className={LINK}>call answering service</a>, or the full <a href="/pricing#ai-receptionist" className={LINK}>AI receptionist pricing</a>. Callers who hang up before the AI answers get a text through <a href="/missed-call-text-back" className={LINK}>missed call text back</a>.
             </p>
           </div>
           <Button variant="primary" onClick={() => openBookingPopup('out-of-hours-pricing')}>

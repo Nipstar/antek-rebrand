@@ -12,6 +12,7 @@ export const pages: string[] = [
   '/ai-receptionist/property-management',
   '/call-answering-service',
   '/out-of-hours-call-answering',
+  '/missed-call-text-back',
   '/locations/southampton',
   '/locations/basingstoke',
   '/locations/winchester',
