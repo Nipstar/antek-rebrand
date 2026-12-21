@@ -224,9 +224,21 @@ export function AIReceptionistIndustryPage({ industry }: Props) {
                   </p>
                 </Card>
               </a>
-              <a href="/ai-receptionist" className="block">
+              <a href="/missed-call-text-back" className="block">
                 <Card hover className="h-full">
                   <Icon letter={String(related.length + 3).padStart(2, '0')} size="md" mono />
+                  <h3 className="font-display font-extrabold text-xl uppercase text-cream mt-4 mb-3">Missed Call Text Back</h3>
+                  <p className="text-body leading-relaxed mb-4">
+                    Included with every plan: a caller who hangs up early still gets a text within seconds.
+                  </p>
+                  <p className="font-sans font-bold text-coral uppercase text-sm tracking-wide">
+                    See Missed Call Text Back &rarr;
+                  </p>
+                </Card>
+              </a>
+              <a href="/ai-receptionist" className="block">
+                <Card hover className="h-full">
+                  <Icon letter={String(related.length + 4).padStart(2, '0')} size="md" mono />
                   <h3 className="font-display font-extrabold text-xl uppercase text-cream mt-4 mb-3">All Industries</h3>
                   <p className="text-body leading-relaxed mb-4">
                     See every industry we build AI receptionists for.

@@ -38,6 +38,7 @@ Industry-specific pages with tailored screening flows:
 Related pages:
 - [Call Answering Service](https://www.antekautomation.com/call-answering-service) — AI call answering vs human answering service vs voicemail, pricing, sector setups
 - [Out of Hours Call Answering](https://www.antekautomation.com/out-of-hours-call-answering) — evenings, weekends and bank holidays; urgent calls flagged; no out-of-hours premium
+- [Missed Call Text Back](https://www.antekautomation.com/missed-call-text-back) — a text to every missed caller within seconds; included with the AI receptionist plans
 
 Live demo numbers (UK, 24/7, powered by Retell AI):
 - Bolt Electrical AI Reception: 07782 214455 (try asking about a fuse board replacement)
