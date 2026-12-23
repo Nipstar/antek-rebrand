@@ -3,9 +3,9 @@ import { PRICES, PRICE_TEXT } from '../../../src/data/pricing'
 import { faqs } from './faqs'
 
 export function Head() {
-  const title = 'AI Receptionist & Call Answering Service UK | From £97/mo'
+  const title = 'AI Receptionist UK for Small Businesses | From £97/mo'
   const description =
-    'AI receptionist that answers every call 24/7, captures caller details and books appointments. UK call answering from £97/month. Live in 24–48 hours.'
+    'AI receptionist for UK small businesses. It answers every call 24/7, screens callers and books appointments in your diary. From £97/month. Live in 24–48 hours.'
   const canonical = 'https://www.antekautomation.com/ai-receptionist'
 
   const breadcrumbSchema = {
@@ -22,7 +22,7 @@ export function Head() {
     '@type': 'Service',
     '@id': `${canonical}#service`,
     name: 'AI Receptionist',
-    description: `AI receptionist and call answering service for UK businesses. Screens callers, captures details, and books appointments 24/7. Plans from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
+    description: `AI receptionist and AI phone answering service for UK small businesses. Screens callers, captures details, and books appointments 24/7. Plans from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
     provider: { '@id': 'https://www.antekautomation.com/#organization' },
     serviceType: 'AI Phone Answering Service',
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -137,7 +137,7 @@ export function Head() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'WebPage',
-            name: 'AI Receptionist for UK Businesses: Every Call Answered, 24/7',
+            name: 'AI Receptionist for UK Small Businesses: Every Call Answered, 24/7',
             url: 'https://www.antekautomation.com/ai-receptionist',
             speakable: {
               '@type': 'SpeakableSpecification',

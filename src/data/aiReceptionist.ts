@@ -97,6 +97,7 @@ export const industries: Record<string, IndustryData> = {
       { question: 'What about Part P and certification questions?', answer: 'It captures what type of work is needed and whether a certificate is required. It doesn\u2019t give electrical advice \u2014 it gathers the information so you can assess the job properly.' },
       { question: 'Will it handle commercial enquiries differently from domestic?', answer: 'If you want it to, yes. You can set different screening flows for domestic vs commercial, so commercial enquiries capture site access details, project scope, and decision-maker contact information.' },
       { question: 'I work with a mate / small team \u2014 can we all see the bookings?', answer: 'Yes. Bookings go into a shared calendar, and call summaries can be sent to multiple people. Everyone sees what\u2019s coming in.' },
+      { question: 'How is this different from a normal call answering service for electricians?', answer: 'A standard electrician answering service usually takes a message for you to deal with later. This asks your own screening questions, separates emergencies from routine work and books the job into your calendar while you\u2019re still on site.' },
       { question: 'How much does it cost?', answer: RECEPTIONIST_COST_ANSWER },
     ],
 
@@ -154,6 +155,7 @@ export const industries: Record<string, IndustryData> = {
       { question: 'Can it guide callers to turn off their stopcock?', answer: 'Yes. For active leaks, it can walk them through locating and turning off the stopcock while capturing the rest of the details. It won\u2019t give plumbing advice, but it can help with basic safety steps you define.' },
       { question: 'I do Gas Safe work \u2014 can it capture boiler details?', answer: 'It asks about boiler make, model, and the nature of the fault. It captures whether there\u2019s a smell of gas and advises them to call the Gas Emergency line if needed before continuing the screening.' },
       { question: 'What about commercial contracts vs domestic one-offs?', answer: 'You can set different screening flows. Commercial enquiries capture site contact, access arrangements, and contract details. Domestic calls focus on the immediate issue and booking.' },
+      { question: 'Is this a call answering service for plumbers or an AI receptionist?', answer: 'Both. It does the job of a plumbing answering service, picking up every call and taking the details, but it is an AI receptionist, so it also asks your emergency questions and books the callout instead of leaving you a list to ring back.' },
       { question: 'How much does it cost?', answer: RECEPTIONIST_COST_ANSWER },
       { question: 'How quickly can I go live?', answer: 'Most plumbers are live within 24\u201348 hours. We pull your services from your website, you tell us your screening rules and emergency criteria, and you forward your number. That\u2019s it.' },
     ],
@@ -165,8 +167,8 @@ export const industries: Record<string, IndustryData> = {
   hvac: {
     slug: 'hvac',
     name: 'HVAC Engineers',
-    metaTitle: 'AI Receptionist for HVAC Engineers UK | Never Miss a Job',
-    metaDescription: 'An AI receptionist for UK HVAC engineers \u2014 answers every call and books jobs 24/7, even through peak season. Certified Retell Gold Partner. Hear a live demo.',
+    metaTitle: 'AI Receptionist for HVAC & Heating Engineers UK',
+    metaDescription: 'An AI receptionist for UK HVAC and heating engineers \u2014 answers every call and books jobs 24/7, even in peak season. Certified Retell Gold Partner. Hear a demo.',
     iconName: 'Thermometer',
     gridDescription: 'AI phone answering that triages heating and cooling emergencies while you\u2019re on a rooftop.',
 
@@ -214,6 +216,7 @@ export const industries: Record<string, IndustryData> = {
       { question: 'What about F-Gas and refrigerant handling questions?', answer: 'It doesn\u2019t give technical advice. It captures system type, refrigerant concerns, and fault symptoms, then routes the information to you for assessment.' },
       { question: 'We do maintenance contracts \u2014 can it capture renewal enquiries?', answer: 'Yes. It can identify existing contract holders, capture renewal interest from new callers, and flag commercial maintenance opportunities separately from one-off repair calls.' },
       { question: 'What happens when someone calls with no heating in winter?', answer: 'It treats loss of heating as a priority. It captures the property details, system type, and how urgent the situation is, then flags the call to you straight away so genuine breakdowns jump the queue during a cold snap.' },
+      { question: 'Does it work for heating engineers and gas engineers too?', answer: 'Yes. HVAC is the label, but the same call answering service suits heating engineers, gas engineers and air conditioning firms. You tell us which work you take on, such as boilers, heat pumps or air con, and it only books the jobs you want.' },
       { question: 'How much does it cost?', answer: RECEPTIONIST_COST_ANSWER },
     ],
 
