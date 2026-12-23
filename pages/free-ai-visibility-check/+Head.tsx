@@ -1,7 +1,7 @@
 const URL = 'https://www.antekautomation.com/free-ai-visibility-check';
-const TITLE = 'Free AI Visibility Check for UK Businesses | Antek Automation';
+const TITLE = 'Free AI Visibility Check for UK Businesses | Antek';
 const DESC =
-  'See whether ChatGPT, Perplexity, Gemini and Google AI Overviews name your business or your competitors. Free automated AI visibility check, scored report by email in about 15 minutes. No call.';
+  'See whether ChatGPT, Perplexity, Gemini and Google AI name your business or your competitors. Free scored report by email in about 15 minutes. No call.';
 
 const FAQS: [string, string][] = [
   ['Is it really free?', 'Yes. It is automated. It costs us pennies to run.'],

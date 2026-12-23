@@ -47,10 +47,10 @@ export function AIReceptionistIndustryPage({ industry }: Props) {
               {industry.heroH1}
             </HeadlineBlock>
             <p className="text-lg md:text-xl text-body leading-relaxed mb-8 max-w-[60ch]">
-              {industry.heroSubhead}
+              {industry.answerBlock}
             </p>
             <p className="text-lg text-body leading-relaxed mb-8 max-w-[60ch]">
-              {industry.answerBlock}
+              {industry.heroSubhead}
             </p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <VoiceDemoButton onClick={() => setIsVoiceChatOpen(true)} />
