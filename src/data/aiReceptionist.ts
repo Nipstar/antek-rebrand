@@ -51,14 +51,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'electricians',
     name: 'Electricians',
     metaTitle: 'AI Receptionist for Electricians UK | Never Miss a Job',
-    metaDescription: 'An AI receptionist for UK electricians \u2014 answers every call and books jobs 24/7 while you\u2019re on the tools. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK electricians. We set it up and look after it. Answers every call and books jobs 24/7 while you’re on the tools. Hear a demo.',
     iconName: 'Zap',
     gridDescription: 'AI phone answering that screens emergency vs routine calls while you\u2019re on the tools.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR ELECTRICIANS',
     heroH1: 'You Can\u2019t Answer the Phone With Your Hands in a Consumer Unit',
     heroSubhead: `Emergency call at 6pm on a Friday? Someone wanting a quote for a full rewire? A landlord needing an EICR? Your AI receptionist handles all of it \u2014 screening callers, capturing job details, and booking the ones worth your time. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Need an answering service for your electrical business? This is an AI one. It answers every call 24/7, screens for emergencies like no power or a burning smell, and books jobs while you\u2019re on the tools. Built for UK electricians, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Need an answering service for your electrical business? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers every call 24/7, screens for emergencies like no power or a burning smell, and books jobs while you\u2019re on the tools. Built for UK electricians, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'Every Missed Call Is a Job That Went to the Bloke Who Answered',
     problemParagraphs: [
@@ -109,14 +109,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'plumbers',
     name: 'Plumbers',
     metaTitle: 'Plumber Answering Service UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK plumbers \u2014 answers every call and books callouts 24/7 while you\u2019re on the job. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK plumbers. We set it up and look after it. Answers every call and books callouts 24/7 while you’re on the job. Hear a demo.',
     iconName: 'Droplets',
     gridDescription: 'AI phone answering that captures emergency leaks and boiler breakdowns while you\u2019re on a job.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR PLUMBERS',
     heroH1: 'A Burst Pipe Waits for No One. Neither Should Your Phone.',
     heroSubhead: `When someone\u2019s kitchen is flooding, they\u2019re calling three plumbers. First to answer wins. Your AI receptionist picks up instantly \u2014 screens for emergencies, captures the details, and books the callout. Even when you\u2019re elbow-deep in someone else\u2019s U-bend. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for a plumber answering service? This is an AI one. It answers every call 24/7, spots emergencies like active leaks and boiler breakdowns, and books the callout while you\u2019re on a job. Built for UK plumbers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Looking for a plumber answering service? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers every call 24/7, spots emergencies like active leaks and boiler breakdowns, and books the callout while you\u2019re on a job. Built for UK plumbers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'They Called. You Were Under a Sink. They Called Someone Else.',
     problemParagraphs: [
@@ -168,14 +168,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'hvac',
     name: 'HVAC Engineers',
     metaTitle: 'AI Receptionist for HVAC & Heating Engineers UK',
-    metaDescription: 'An AI receptionist for UK HVAC and heating engineers \u2014 answers every call and books jobs 24/7, even in peak season. Certified Retell Gold Partner. Hear a demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK HVAC and heating engineers. We set it up and look after it. Answers every call and books jobs 24/7. Hear a live demo.',
     iconName: 'Thermometer',
     gridDescription: 'AI phone answering that triages heating and cooling emergencies while you\u2019re on a rooftop.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR HVAC ENGINEERS',
     heroH1: 'It\u2019s January. Their Boiler\u2019s Dead. You\u2019re on Another Job.',
     heroSubhead: `No heating in winter is a crisis, not a voicemail. Your AI receptionist picks up instantly, screens for emergencies, captures system details, and books the callout \u2014 while you\u2019re finishing the job you\u2019re already on. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Need a call answering service for your heating and cooling business? This is an AI one. It answers every call 24/7, treats loss of heating as a priority, captures system details and books the callout. Built for UK HVAC engineers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Need a call answering service for your heating and cooling business? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers every call 24/7, treats loss of heating as a priority, captures system details and books the callout. Built for UK HVAC engineers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'Peak Season Doesn\u2019t Care That You\u2019re Already Flat Out',
     problemParagraphs: [
@@ -228,14 +228,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'accountants',
     name: 'Accountants',
     metaTitle: 'Answering Service for Accountants UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK accountants \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK accountants. We set it up and look after it. Answers every call, screens enquiries and books consultations. Hear a demo.',
     iconName: 'Calculator',
     gridDescription: 'AI phone answering that screens new client enquiries while you\u2019re buried in returns.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR ACCOUNTANTS',
     heroH1: 'A Business Owner Called Looking for a New Accountant. You Were Doing Someone Else\u2019s Tax Return.',
     heroSubhead: `That missed call might be a sole trader needing basic bookkeeping. Or it might be a limited company doing \u00a3800K turnover looking to switch accountants. Your AI receptionist finds out before you lift a finger. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for an answering service for your accountancy practice? This is an AI one. It answers every call 24/7, separates new enquiries from existing clients, and books consultations, even through the self-assessment rush. Built for UK accountants, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Looking for an answering service for your accountancy practice? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers every call 24/7, separates new enquiries from existing clients, and books consultations, even through the self-assessment rush. Built for UK accountants, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'You Don\u2019t Get 50 Calls a Day. But the Ones You Get Could Be Worth \u00a350,000.',
     problemParagraphs: [
@@ -287,14 +287,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'lawyers',
     name: 'Lawyers & Solicitors',
     metaTitle: 'Answering Service for Solicitors | AI Receptionist UK',
-    metaDescription: 'An AI receptionist for UK law firms \u2014 answers every call, screens enquiries and books consultations 24/7. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK law firms. We set it up and look after it. Answers every call, screens enquiries and books consultations. Hear a demo.',
     iconName: 'Scale',
     gridDescription: 'AI phone answering that screens client enquiries and captures case details while you\u2019re in meetings.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR LAW FIRMS',
     heroH1: 'Your Next Client Called While You Were With Your Current One',
     heroSubhead: `Personal injury, conveyancing, family law, commercial disputes \u2014 when someone needs a solicitor, they need one now. Your AI receptionist screens every call, captures the case details, and books consultations so you never lose an instruction because you were doing your job. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Need an answering service for your solicitors\u2019 firm? This one runs on AI. It answers every call 24/7, captures case details and opposing party names for your conflict check, and books consultations with the right fee earner. Built for UK law firms, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Need an answering service for your solicitors\u2019 firm? Antek Automation’s runs on AI and is done for you: we build it, test it and look after it. It answers every call 24/7, captures case details and opposing party names for your conflict check, and books consultations with the right fee earner. Built for UK law firms, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'They Won\u2019t Leave a Voicemail. They\u2019ll Just Call Another Firm.',
     problemParagraphs: [
@@ -345,14 +345,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'veterinary-practices',
     name: 'Veterinary Practices',
     metaTitle: 'Veterinary Answering Service UK | AI Vet Receptionist',
-    metaDescription: 'An AI receptionist for UK vets \u2014 answers every call, triages urgent cases and books appointments 24/7. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK vets. We set it up and look after it. Answers every call, triages urgent cases and books appointments 24/7. Hear a demo.',
     iconName: 'Stethoscope',
     gridDescription: 'AI phone answering that triages emergencies and books appointments while your team focuses on patients.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR VETS',
     heroH1: 'Your Receptionist Is Dealing With a Distressed Owner. The Phone\u2019s Ringing. Again.',
     heroSubhead: `Vet reception is one of the hardest front-desk jobs going. Your team is juggling walk-ins, dispensing meds, calming anxious owners, and trying to answer a phone that never stops. Your AI receptionist takes the calls they can\u2019t get to \u2014 triaging emergencies, booking routine appointments, and capturing the details your team needs. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for a veterinary answering service? This is an AI one. It answers every call to your practice 24/7, triages urgent cases against the criteria you set, and books routine appointments. Built for UK vet practices, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Looking for a veterinary answering service? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers every call to your practice 24/7, triages urgent cases against the criteria you set, and books routine appointments. Built for UK vet practices, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'Your Reception Team Is Brilliant. They\u2019re Also Overwhelmed.',
     problemParagraphs: [
@@ -404,14 +404,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'dentists',
     name: 'Dentists',
     metaTitle: 'Dental Answering Service UK | AI Receptionist',
-    metaDescription: 'An AI receptionist for UK dentists \u2014 answers every call and fills appointments 24/7, even out of hours. Certified Retell Gold Partner. Hear a live demo.',
+    metaDescription: 'Done-for-you AI receptionist for UK dentists. We set it up and look after it. Answers every call and fills appointments 24/7, even out of hours. Hear a demo.',
     iconName: 'Smile',
     gridDescription: 'AI phone answering that books appointments and triages dental emergencies while your team treats patients.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR DENTISTS',
     heroH1: 'The Phone Rang 40 Times Today. Your Receptionist Answered 25.',
     heroSubhead: `Dental reception desks are chaos. Check-ins, payments, nervous patients, treatment plan questions \u2014 and a phone that won\u2019t stop ringing. Your AI receptionist handles the overflow, booking appointments and screening emergencies so your front desk can focus on the people actually in the practice. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for a dental answering service? This is an AI one. It answers your practice\u2019s calls 24/7, books patients into the right diary and flags dental emergencies for your team. Built for UK dental practices, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Looking for a dental answering service? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers your practice\u2019s calls 24/7, books patients into the right diary and flags dental emergencies for your team. Built for UK dental practices, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'You\u2019re Not Losing Patients Because of Your Dentistry. You\u2019re Losing Them Because Nobody Answered the Phone.',
     problemParagraphs: [
@@ -462,14 +462,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'therapists',
     name: 'Therapists',
     metaTitle: 'AI Receptionist for Therapists UK | 24/7 Booking',
-    metaDescription: 'An AI receptionist for therapy practices \u2014 answers calls, books sessions and handles enquiries 24/7, so you never interrupt a session. Book a free demo.',
+    metaDescription: 'Done-for-you AI receptionist for therapists. We set it up and look after it. Answers enquiries and books sessions 24/7, so you never interrupt a session.',
     iconName: 'Brain',
     gridDescription: 'AI phone answering that handles enquiries and books consultations while you\u2019re in session.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR THERAPISTS',
     heroH1: 'You Can\u2019t Answer the Phone When You\u2019re With a Client. But They Can\u2019t Wait Until You\u2019re Free.',
     heroSubhead: `Someone reaches out for therapy when they\u2019re ready \u2014 not when it\u2019s convenient for your diary. Your AI receptionist answers that call with warmth and care, captures what they need, and books an initial consultation. No missed opportunities. No pressure. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for an answering service for your therapy practice? This is an AI one. It answers enquiries 24/7 in a calm, warm tone, captures what the caller needs without probing for clinical detail, and books the first session. Built for UK therapists, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
+    answerBlock: `Looking for an answering service for your therapy practice? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers enquiries 24/7 in a calm, warm tone, captures what the caller needs without probing for clinical detail, and books the first session. Built for UK therapists, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24\u201348 hours.`,
 
     problemH2: 'The Hardest Part of Getting Therapy Is Making That First Call. Don\u2019t Let It Go to Voicemail.',
     problemParagraphs: [
@@ -522,14 +522,14 @@ export const industries: Record<string, IndustryData> = {
     slug: 'property-management',
     name: 'Property Managers',
     metaTitle: 'Property Management Answering Service | AI Receptionist',
-    metaDescription: `AI answering service for UK letting agents and property managers: tenant repairs logged, viewings booked, emergencies flagged 24/7. From ${PRICE_TEXT.receptionistMonthly}.`,
+    metaDescription: `Done-for-you AI answering service for UK letting agents and property managers. Repairs logged, viewings booked, emergencies flagged 24/7. From ${PRICE_TEXT.receptionistMonthly}.`,
     iconName: 'Building2',
     gridDescription: 'AI phone answering that logs tenant repairs, books viewings and flags out-of-hours emergencies.',
 
     heroEyebrow: 'AI RECEPTIONIST FOR PROPERTY MANAGERS',
     heroH1: 'AI Receptionist for Property Managers and Letting Agents',
     heroSubhead: `A tenant’s boiler has packed up. A landlord wants an update. Two people want to view the same flat. All at once, and you’re out on an inspection. Your AI receptionist answers every one of them, logs the details and books what needs booking. From ${PRICE_TEXT.receptionistMonthly}.`,
-    answerBlock: `Looking for a property management answering service? This is an AI one. It answers tenant, landlord and applicant calls 24/7, logs repair reports with the details your contractor needs, books viewings and flags out-of-hours emergencies. Built for UK letting agents and property managers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24–48 hours.`,
+    answerBlock: `Looking for a property management answering service? Antek Automation’s AI one is done for you: we build it, test it and look after it. It answers tenant, landlord and applicant calls 24/7, logs repair reports with the details your contractor needs, books viewings and flags out-of-hours emergencies. Built for UK letting agents and property managers, from ${PRICE_TEXT.receptionistMonthly} plus setup, and usually live within 24–48 hours.`,
 
     problemH2: 'Your Phone Doesn’t Stop at 5pm. Neither Do Leaks.',
     problemParagraphs: [

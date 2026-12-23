@@ -26,7 +26,11 @@ export const faqs: { q: string; a: string; links?: InlineLink[] }[] = [
   },
   {
     q: 'What if I already have a voicemail or answering service?',
-    a: 'You’ll wonder why you kept it this long. Voicemail captures maybe 20% of callers. An answering service takes a message. This qualifies the lead, captures details, and books the appointment. Different league.',
+    a: 'You’ll wonder why you kept it this long. Plenty of callers hang up without leaving a voicemail. An answering service takes a message. This qualifies the lead, captures details, and books the appointment. Different league.',
+  },
+  {
+    q: 'Do you set up and manage the AI receptionist for me?',
+    a: 'Yes, it is done for you. We build the receptionist around your services, prices and booking rules, connect your calendar, test it with you before it goes live, and look after it afterwards. You tell us how you want calls handled and give us access to your diary. We do the rest.',
   },
   {
     q: 'Is an AI receptionist worth it for a small business?',

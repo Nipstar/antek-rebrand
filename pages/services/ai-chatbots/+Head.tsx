@@ -6,7 +6,7 @@ export function Head() {
       <title>AI Chatbot for Your Website | UK Small Businesses | Antek</title>
       <meta
         name="description"
-        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
+        content="Done-for-you AI chatbot for your website, trained on your business. We build it and look after it. Answers visitors, captures leads and books appointments 24/7."
       />
       <link rel="canonical" href="https://www.antekautomation.com/services/ai-chatbots" />
 
@@ -14,7 +14,7 @@ export function Head() {
       <meta property="og:title" content="AI Chatbot for Your Website | UK Small Businesses | Antek" />
       <meta
         property="og:description"
-        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
+        content="Done-for-you AI chatbot for your website, trained on your business. We build it and look after it. Answers visitors, captures leads and books appointments 24/7."
       />
       <meta property="og:url" content="https://www.antekautomation.com/services/ai-chatbots" />
       <meta property="og:type" content="website" />
@@ -25,7 +25,7 @@ export function Head() {
       <meta name="twitter:title" content="AI Chatbot for Your Website | UK Small Businesses | Antek" />
       <meta
         name="twitter:description"
-        content="An AI chatbot for your website, trained on your own business. Answers visitors, captures leads and books appointments 24/7. Built for UK small businesses."
+        content="Done-for-you AI chatbot for your website, trained on your business. We build it and look after it. Answers visitors, captures leads and books appointments 24/7."
       />
 
       {/* BreadcrumbList Schema */}

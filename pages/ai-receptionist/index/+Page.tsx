@@ -84,16 +84,15 @@ export default function Page() {
             <HeadlineBlock as="h1" kicker={<>AI RECEPTIONIST &bull; UK</>}>
               AI Receptionist for UK Small Businesses: <span className="text-coral">Every Call Answered, 24/7</span>
             </HeadlineBlock>
+            <p className="text-lg md:text-xl text-body leading-normal mt-6 max-w-[60ch]">
+              Antek Automation&rsquo;s AI receptionist is done for you: we build it, test it and look after it. It answers every call to your UK small business 24/7, screens callers, captures their details and books appointments into your calendar. From {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell Gold Partner based in Andover, Hampshire.
+            </p>
             <p className="font-display font-extrabold uppercase text-cream text-[clamp(1.5rem,3vw,2rem)] leading-[0.95] tracking-[-0.01em] mt-6 max-w-[40ch]">
               Every Missed Call Is a Customer Who <span className="text-coral">Found Someone Else</span>
             </p>
-            <p className="text-lg md:text-xl text-body leading-normal mb-6 mt-6 max-w-[60ch]">
-              An AI receptionist that picks up when you can&rsquo;t. It screens callers, captures
-              the details you need, and books them into your calendar &mdash; 24/7, including
-              weekends and bank holidays. From {PRICE_TEXT.receptionistMonthly}.
-            </p>
-            <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
-              Antek Automation&rsquo;s AI receptionist answers every call to your business 24/7, screens callers, captures their details and books appointments into your calendar. It&rsquo;s an AI answering service for UK small businesses, from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell Gold Partner based in Andover, Hampshire.
+            <p className="text-lg text-body leading-normal mb-8 mt-6 max-w-[60ch]">
+              It&rsquo;s an AI answering service that picks up when you can&rsquo;t, including evenings,
+              weekends and bank holidays.
             </p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <a href="#demo">
@@ -163,7 +162,7 @@ export default function Page() {
               A human virtual receptionist or answering service puts a person on your line. That works until they&rsquo;re busy with another caller, and most charge by the call or the minute.
             </p>
             <p className="text-lg text-body leading-normal">
-              An AI receptionist answers every call at once, 24/7, and books the appointment itself. Voicemail is free, but it captures maybe 20% of callers. Comparing options? Our <a href="/call-answering-service" className={LINK}>call answering service</a> page goes through it in more detail, and our <a href="/virtual-receptionist" className={LINK}>virtual receptionist</a> page covers AI against a human receptionist. Every plan also includes <a href="/missed-call-text-back" className={LINK}>missed call text back</a>, so a caller who hangs up early still gets a text.
+              An AI receptionist answers every call at once, 24/7, and books the appointment itself. Voicemail is free, but plenty of callers hang up without leaving a message. Comparing options? See our <a href="https://blog.antekautomation.com/best-ai-receptionist-uk/" className={LINK}>best AI receptionist UK comparison</a>. Our <a href="/call-answering-service" className={LINK}>call answering service</a> page goes through it in more detail, and our <a href="/virtual-receptionist" className={LINK}>virtual receptionist</a> page covers AI against a human receptionist. Every plan also includes <a href="/missed-call-text-back" className={LINK}>missed call text back</a>, so a caller who hangs up early still gets a text.
             </p>
           </div>
           <AnsweringComparisonTable />

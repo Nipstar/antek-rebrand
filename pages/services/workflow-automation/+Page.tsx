@@ -429,7 +429,7 @@ export default function Page() {
                 <Icon letter="01" size="md" mono />
                 <h4 className="font-display font-extrabold text-lg uppercase text-cream mt-4 mb-2">AI Receptionist</h4>
                 <p className="text-body text-sm leading-normal">
-                  Productised phone answering from {PRICE_TEXT.receptionistMonthly}. Screens callers and books appointments 24/7.
+                  Done-for-you phone answering from {PRICE_TEXT.receptionistMonthly}. Screens callers and books appointments 24/7.
                 </p>
               </Card>
             </a>

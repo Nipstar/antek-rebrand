@@ -11,10 +11,10 @@ Email: hello@antekautomation.com
 
 ## Core Services
 
-### AI Receptionist (Productised)
+### AI Receptionist (Done for You)
 Page: https://www.antekautomation.com/ai-receptionist
 
-Productised AI receptionist and AI phone answering service for UK small businesses, including trades. Screens every caller, captures the details you need, and books qualified enquiries straight into your calendar.
+Done-for-you AI receptionist and AI phone answering service for UK small businesses, including trades. Antek Automation builds it, tests it and looks after it. Screens every caller, captures the details you need, and books qualified enquiries straight into your calendar.
 
 Pricing tiers:
 - Starter: £97/month + setup from £497 (one-off). Includes 120 call minutes. Call answering, screening, summaries.

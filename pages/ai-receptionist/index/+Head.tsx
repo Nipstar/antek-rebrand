@@ -3,9 +3,9 @@ import { PRICES, PRICE_TEXT } from '../../../src/data/pricing'
 import { faqs } from './faqs'
 
 export function Head() {
-  const title = 'AI Receptionist UK for Small Businesses | From £97/mo'
+  const title = 'AI Receptionist UK, Done for You | From £97/mo'
   const description =
-    'AI receptionist for UK small businesses. It answers every call 24/7, screens callers and books appointments in your diary. From £97/month. Live in 24–48 hours.'
+    'Done-for-you AI receptionist for UK small businesses. We build it, test it and look after it. Answers every call 24/7 and books appointments. From £97/month.'
   const canonical = 'https://www.antekautomation.com/ai-receptionist'
 
   const breadcrumbSchema = {
@@ -22,7 +22,7 @@ export function Head() {
     '@type': 'Service',
     '@id': `${canonical}#service`,
     name: 'AI Receptionist',
-    description: `AI receptionist and AI phone answering service for UK small businesses. Screens callers, captures details, and books appointments 24/7. Plans from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
+    description: `Done-for-you AI receptionist and AI phone answering service for UK small businesses. Built, tested and looked after by Antek Automation. Screens callers, captures details, and books appointments 24/7. Plans from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}.`,
     provider: { '@id': 'https://www.antekautomation.com/#organization' },
     serviceType: 'AI Phone Answering Service',
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
