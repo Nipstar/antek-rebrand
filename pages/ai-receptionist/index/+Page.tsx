@@ -82,7 +82,7 @@ export default function Page() {
         <Container className="py-20 md:py-28">
           <div className="max-w-4xl">
             <HeadlineBlock as="h1" kicker={<>AI RECEPTIONIST &bull; UK</>}>
-              AI Receptionist for UK Businesses: <span className="text-coral">Every Call Answered, 24/7</span>
+              AI Receptionist for UK Small Businesses: <span className="text-coral">Every Call Answered, 24/7</span>
             </HeadlineBlock>
             <p className="font-display font-extrabold uppercase text-cream text-[clamp(1.5rem,3vw,2rem)] leading-[0.95] tracking-[-0.01em] mt-6 max-w-[40ch]">
               Every Missed Call Is a Customer Who <span className="text-coral">Found Someone Else</span>
@@ -93,7 +93,7 @@ export default function Page() {
               weekends and bank holidays. From {PRICE_TEXT.receptionistMonthly}.
             </p>
             <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
-              Antek Automation&rsquo;s AI receptionist answers every call to your business 24/7, screens callers, captures their details and books appointments into your calendar. It&rsquo;s a virtual receptionist and call answering service for UK businesses, from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell Gold Partner based in Andover, Hampshire.
+              Antek Automation&rsquo;s AI receptionist answers every call to your business 24/7, screens callers, captures their details and books appointments into your calendar. It&rsquo;s an AI answering service for UK small businesses, from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, and live within 24&ndash;48 hours. Built by a Certified Retell Gold Partner based in Andover, Hampshire.
             </p>
             <div className="flex flex-col md:flex-row gap-4 md:gap-6">
               <a href="#demo">
@@ -132,6 +132,26 @@ export default function Page() {
         </Container>
       </section>
 
+      {/* ── WHAT PEOPLE CALL IT ── */}
+      <section className="py-20 md:py-28 border-b border-hairline">
+        <Container>
+          <HeadlineBlock className="mb-8">
+            AI Receptionist or <span className="text-coral">AI Answering Service?</span>
+          </HeadlineBlock>
+          <div className="space-y-6 text-lg text-body leading-normal max-w-[65ch]">
+            <p>
+              They&rsquo;re mostly names for the same thing. An AI answering service, an AI phone receptionist, AI call answering and AI telephone answering all mean software that picks up your business calls and talks to the caller.
+            </p>
+            <p>
+              What differs is how much it does after hello. A basic AI phone answering service takes a message. Ours handles the call: it asks your questions, works out what&rsquo;s urgent, books the appointment and sends you a summary.
+            </p>
+            <p>
+              For a small business that means proper call handling without hiring anyone. You forward your existing number to it, so there is no new number to give out.
+            </p>
+          </div>
+        </Container>
+      </section>
+
       {/* ── COMPARISON ── */}
       <section className="py-20 md:py-28 border-b border-hairline">
         <Container>
@@ -156,16 +176,33 @@ export default function Page() {
       <section className="py-20 md:py-28">
         <Container>
           <HeadlineBlock className="mb-6">
-            Simple, <span className="text-coral">Transparent Pricing</span>
+            How Much Does an <span className="text-coral">AI Receptionist Cost?</span>
           </HeadlineBlock>
           <p className="text-lg text-body leading-normal mb-10 max-w-[65ch]">
-            Plans start from {PRICE_TEXT.receptionistMonthly}. {PRICE_TEXT.receptionistMinutes}, {PRICE_TEXT.receptionistOverage}. No hidden fees. Setup from
-            &pound;{PRICES.receptionist.setupFrom}. The exact cost depends on your call volume and what integrations you need
+            Our AI receptionist costs from {PRICE_TEXT.receptionistMonthly}, with {PRICE_TEXT.receptionistMinutes} and extra minutes at &pound;{PRICES.receptionist.overagePerMin.toFixed(2)} each. The Standard plan is {PRICE_TEXT.receptionistStandardMonthly} with {PRICES.receptionist.standard.minutes} minutes. Setup is from
+            &pound;{PRICES.receptionist.setupFrom}, one-off. No hidden fees. The exact cost depends on your call volume and what integrations you need
             &mdash; book a quick chat and we&rsquo;ll give you a straight answer. Every tier is on our <a href="/pricing#ai-receptionist" className={LINK}>AI receptionist pricing</a> page.
           </p>
           <a href="/contact">
             <Button variant="primary">Book a 30-Min Discovery Call</Button>
           </a>
+        </Container>
+      </section>
+
+      {/* ── TRADES ── */}
+      <section id="trades" className="py-20 md:py-28 border-b border-hairline">
+        <Container>
+          <HeadlineBlock className="mb-8">
+            AI Receptionist for <span className="text-coral">Trades</span>
+          </HeadlineBlock>
+          <div className="space-y-6 text-lg text-body leading-normal max-w-[65ch]">
+            <p>
+              Tradesmen miss calls for a good reason: they&rsquo;re up a ladder, under a sink or driving. An AI receptionist works as an answering service for tradesmen that never needs you to stop. It asks what the job is, where it is and how urgent it is, then books the visit or sends you the details.
+            </p>
+            <p>
+              We have setups for <a href="/ai-receptionist/plumbers" className={LINK}>plumbers</a>, <a href="/ai-receptionist/electricians" className={LINK}>electricians</a> and <a href="/ai-receptionist/hvac" className={LINK}>heating and HVAC engineers</a>, each with its own emergency questions. Builder, roofer, locksmith or another trade? The setup works the same way: tell us the questions you ask on the phone and we build it around them.
+            </p>
+          </div>
         </Container>
       </section>
 
@@ -240,7 +277,7 @@ export default function Page() {
       </div>
 
       <QuickRecap items={[
-        'An AI receptionist and call answering service for UK businesses: answers every call, screens callers against your criteria, and books appointments 24/7',
+        'An AI receptionist and AI answering service for UK small businesses: answers every call, screens callers against your criteria, and books appointments 24/7',
         'For UK trades businesses, professional services, property managers and healthcare practices missing calls during the working day or out of hours',
         `From ${PRICE_TEXT.receptionistMonthly} + ${PRICE_TEXT.receptionistSetup} — <a href="/pricing#ai-receptionist" class="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors">see full pricing</a>`,
         'Live in 24–48 hours — we pull your services from your website, you set the screening questions',

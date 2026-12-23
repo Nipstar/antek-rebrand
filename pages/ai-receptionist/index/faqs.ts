@@ -1,5 +1,5 @@
 import type { InlineLink } from '../../../src/components/LinkedText'
-import { PRICES, PRICE_TEXT } from '../../../src/data/pricing'
+import { PRICE_TEXT } from '../../../src/data/pricing'
 
 // Shared by +Page.tsx (visible FAQ) and +Head.tsx (FAQPage JSON-LD) so the
 // schema matches the visible answers word for word.
@@ -29,12 +29,16 @@ export const faqs: { q: string; a: string; links?: InlineLink[] }[] = [
     a: 'You’ll wonder why you kept it this long. Voicemail captures maybe 20% of callers. An answering service takes a message. This qualifies the lead, captures details, and books the appointment. Different league.',
   },
   {
-    q: 'How much does a virtual receptionist cost?',
-    a: `Our AI virtual receptionist costs from ${PRICE_TEXT.receptionistMonthly} with ${PRICES.receptionist.starter.minutes} call minutes included, or ${PRICE_TEXT.receptionistStandardMonthly} with ${PRICES.receptionist.standard.minutes} minutes, plus ${PRICE_TEXT.receptionistSetup}. Extra minutes are £${PRICES.receptionist.overagePerMin.toFixed(2)} each. Human virtual receptionists and answering services usually charge per call or per minute, and prices vary by provider.`,
+    q: 'Is an AI receptionist worth it for a small business?',
+    a: `It depends on what a missed call costs you. If one extra job a month is worth more than ${PRICE_TEXT.receptionistMonthly}, it is likely to pay for itself. If you only get a handful of calls a week and can ring people back quickly, you may not need one, and we’ll tell you so.`,
   },
   {
-    q: 'Is there an AI call answering service in the UK?',
-    a: `Yes, that’s what this is. Antek Automation’s AI call answering service is built for UK businesses: it answers every call 24/7, captures the caller’s details and books appointments into your calendar. It costs from ${PRICE_TEXT.receptionistMonthly}.`,
+    q: 'What is the difference between an AI receptionist and an AI answering service?',
+    a: 'Mostly the name. Both answer your business calls with an AI voice agent. Some AI answering services only take a message, while an AI receptionist also screens the caller and books the appointment. Ours does all three.',
+  },
+  {
+    q: 'Is there an AI phone answering service in the UK?',
+    a: `Yes, that’s what this is. Antek Automation’s AI phone answering service is built for UK businesses: it answers every call 24/7, captures the caller’s details and books appointments into your calendar. It costs from ${PRICE_TEXT.receptionistMonthly}.`,
   },
   {
     q: 'Can it answer calls out of hours?',
@@ -62,7 +66,7 @@ export const faqs: { q: string; a: string; links?: InlineLink[] }[] = [
     a: 'It’s a voice agent that answers incoming calls in place of, or alongside, a human receptionist. For a business that means no missed calls, consistent screening every time, and a summary of every call whether you were free to take it or not.',
   },
   {
-    q: 'How much does it cost?',
+    q: 'How much does an AI receptionist cost in the UK?',
     a: `Plans start from ${PRICE_TEXT.receptionistMonthly} with ${PRICE_TEXT.receptionistSetup}. ${PRICE_TEXT.receptionistMinutes}, ${PRICE_TEXT.receptionistOverage}. Book a quick call and we’ll give you a straight answer based on your needs.`,
   },
   {
