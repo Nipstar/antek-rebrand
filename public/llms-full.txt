@@ -17,10 +17,11 @@ Page: https://www.antekautomation.com/ai-receptionist
 Done-for-you AI receptionist and AI phone answering service for UK small businesses, including trades. Antek Automation builds it, tests it and looks after it. Screens every caller, captures the details you need, and books qualified enquiries straight into your calendar.
 
 Pricing tiers:
-- Starter: £97/month + setup from £497 (one-off). Includes 120 call minutes. Call answering, screening, summaries.
-- Standard: £198/month + setup from £497 (one-off). Includes 240 call minutes. Adds CRM and API integrations.
+- Starter: £97/month + setup from £497 (one-off). Includes 200 call minutes. Call answering, screening, summaries.
+- Standard: £198/month + setup from £497 (one-off). Includes 500 call minutes. Adds CRM and API integrations.
 - Pro: Contact sales. Custom minutes. Adds workflow automations for complex voice agent workflows.
 - Overage: £0.18/min over included minutes.
+- Bespoke builds: instead of a monthly plan, we can build the agent on a Retell account in the client's own name. The client pays Retell directly for call usage, and Antek Automation charges a development fee based on a £500 day rate, with a fixed quote before work starts. Suits unusual call flows, high call volumes or businesses that want to own the platform account.
 
 Live in 24–48 hours. No contract — rolling monthly with 30 days' notice.
 
@@ -51,7 +52,7 @@ Page: https://www.antekautomation.com/services/ai-voice-assistants
 
 24/7 AI-powered phone agents built on Retell AI (Certified Partner). Picks up on the first ring, answers questions, books appointments, captures caller details, and transfers calls when needed.
 
-Same pricing tiers as AI Receptionist (Starter £97, Standard £198, Pro contact sales). 120 minutes included on Starter, 240 on Standard. £0.18/min overage. Pro tier includes workflow automations for complex voice agent workflows.
+Same pricing tiers as AI Receptionist (Starter £97, Standard £198, Pro contact sales). 200 minutes included on Starter, 500 on Standard. £0.18/min overage. Pro tier includes workflow automations for complex voice agent workflows. Bespoke builds on a Retell account in the client's own name are also available: the client pays Retell directly for usage, plus a development fee based on our £500 day rate.
 
 ### AI Chatbots
 Page: https://www.antekautomation.com/services/ai-chatbots

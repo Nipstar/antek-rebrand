@@ -10,13 +10,13 @@
       {
         "name": "Starter",
         "monthly": 97,
-        "minutes": 120,
+        "minutes": 200,
         "includes": "Call answering, screening, calendar booking, summaries"
       },
       {
         "name": "Standard",
         "monthly": 198,
-        "minutes": 240,
+        "minutes": 500,
         "includes": "Starter + CRM and API integrations"
       },
       {
@@ -84,12 +84,12 @@
       {
         "name": "Starter",
         "monthly": 97,
-        "minutes": 120
+        "minutes": 200
       },
       {
         "name": "Standard",
         "monthly": 198,
-        "minutes": 240
+        "minutes": 500
       },
       {
         "name": "Pro",
@@ -99,6 +99,10 @@
       }
     ],
     "setupFrom": true
+  },
+  "bespokeBuild": {
+    "dayRate": 500,
+    "billing": "development fee, client pays Retell directly for usage"
   },
   "website": {
     "name": "Website Design",
