@@ -5,8 +5,8 @@
 
 export const PRICES = {
   receptionist: {
-    starter: { monthly: 97, minutes: 120 },
-    standard: { monthly: 198, minutes: 240 },
+    starter: { monthly: 97, minutes: 200 },
+    standard: { monthly: 198, minutes: 500 },
     setupFrom: 497,
     overagePerMin: 0.18,
     goLive: '24–48 hours',
@@ -34,6 +34,8 @@ export const PRICES = {
     maxPages: 8,
     goLive: '2 to 3 weeks',
   },
+  // Development fee only: the client pays Retell directly for call usage.
+  bespoke: { dayRate: 500 },
   noticeDays: 30,
 } as const
 
@@ -56,6 +58,7 @@ export const PRICE_TEXT = {
   geoRetainerFrom: `from ${gbp(PRICES.geo.retainerFrom)}/month`,
   websiteFrom: `from ${gbp(PRICES.website.from)}`,
   websiteExtraPage: gbp(PRICES.website.extraPage),
+  bespokeDayRate: `${gbp(PRICES.bespoke.dayRate)} a day`,
 } as const
 
 // The one true line about contracts. The GEO retainer has a minimum term,

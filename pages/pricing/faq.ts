@@ -21,7 +21,11 @@ export const faq = [
   },
   {
     q: "When do you quote bespoke?",
-    a: "Workflow automations with five or more steps, complex CRM integrations, or multi-system builds are scoped per project. We'll always audit first and give you a fixed quote before starting.",
+    a: "Workflow automations with five or more steps, complex CRM integrations, or multi-system builds are scoped per project. We'll always audit first and give you a fixed quote before starting. We also quote bespoke voice agents built on a Retell account in your own name, where you pay Retell directly for call usage and pay us a development fee for the build.",
+  },
+  {
+    q: "Can I pay Retell directly instead of a monthly plan?",
+    a: `Yes. For bespoke builds we set the agent up on a Retell account in your name, so you pay Retell directly for call usage. We charge a development fee for the build, based on our £${PRICES.bespoke.dayRate} day rate, and give you a fixed quote before any work starts.`,
   },
   {
     q: "Do you offer discounts for multi-product bundles?",

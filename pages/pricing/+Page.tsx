@@ -27,7 +27,7 @@ export default function Page() {
               Transparent Pricing for <span className="text-coral">AI Automation</span>
             </HeadlineBlock>
             <p className="text-xl text-body leading-normal mb-8 mt-6 max-w-[60ch]">
-              Fixed monthly plans for voice AI and chatbots. One-off projects for workflow automation and GEO audits. Voice plans start with 120 call minutes included. Chatbot plans include {PRICES.chatbot.conversations} conversations a month. No hidden fees.
+              Fixed monthly plans for voice AI and chatbots. One-off projects for workflow automation and GEO audits. Voice plans start with {PRICES.receptionist.starter.minutes} call minutes included. Chatbot plans include {PRICES.chatbot.conversations} conversations a month. No hidden fees.
             </p>
             <p className="text-lg text-body leading-normal mb-8 max-w-[60ch]">
               Antek Automation&rsquo;s pricing for UK businesses: an AI receptionist from {PRICE_TEXT.receptionistMonthly} with {PRICES.receptionist.starter.minutes} minutes included, an AI chatbot at {PRICE_TEXT.chatbotMonthly}, workflow automation {PRICE_TEXT.workflowFrom} per project and GEO audits from {PRICE_TEXT.geoQuickCheck}. Monthly plans roll month to month with {PRICES.noticeDays} days&rsquo; notice. Based in Andover, Hampshire, and a Certified Retell Gold Partner.
@@ -96,6 +96,12 @@ export default function Page() {
                   <p className="text-xs text-muted mt-1">{tier.note}</p>
                 </div>
               ))}
+              <div className="border-2 border-hairline bg-charcoal p-6">
+                <h4 className="font-display font-extrabold text-lg uppercase text-cream mb-2">Bespoke builds</h4>
+                <p className="text-sm text-body leading-normal">
+                  Need something bespoke? We can build your agent on a Retell account in your own name. You pay Retell directly for call usage, and we charge a development fee for the build at our day rate of £{PRICES.bespoke.dayRate}, with a fixed quote before we start, instead of a monthly plan. It suits unusual call flows, high call volumes or businesses that want to own the platform account.
+                </p>
+              </div>
               <a href="/contact" className="block">
                 <Button variant="primary" className="w-full text-center">
                   Book a free 30-min discovery call about Voice AI
