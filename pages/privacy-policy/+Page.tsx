@@ -10,7 +10,7 @@ export default function Page() {
         <Container className="py-16">
           <HeadlineBlock as="h1" className="mb-6">Privacy <span className="text-coral">Policy</span></HeadlineBlock>
           <p className="text-lg text-body">
-            Last updated: {new Date().toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}
+            Last updated: 29 December 2026
           </p>
         </Container>
       </div>
@@ -89,7 +89,7 @@ export default function Page() {
           <section>
             <h2 className="font-display font-extrabold text-2xl uppercase tracking-tight-lg mb-4 text-cream">6. Data Residency and International Transfers</h2>
             <p className="leading-relaxed">
-              Our primary data processing takes place within the UK and EU. We use third-party service providers — including Retell AI for voice agent infrastructure and Supabase for data storage — whose servers may be located within the EU or UK. Where data is processed outside the UK, we ensure appropriate safeguards are in place (standard contractual clauses or adequacy decisions) in accordance with UK GDPR.
+              Some of the service providers we use store and process data outside the UK. In particular, our AI voice and chat agents run on Retell AI, which stores and processes call recordings, transcripts and chat data in the United States. Where your personal data is transferred outside the UK, we rely on appropriate safeguards under UK GDPR, such as UK adequacy regulations or standard contractual clauses with the UK International Data Transfer Addendum, set out in our data processing agreements with those providers.
             </p>
           </section>
 
@@ -100,8 +100,9 @@ export default function Page() {
             </p>
             <ul className="list-disc list-inside space-y-2 leading-relaxed">
               <li>Contact form submissions: Up to 3 years for business records</li>
-              <li>Call recordings and call transcripts: 90 days, then permanently deleted</li>
-              <li>Chat transcripts and chatbot session data: Up to 12 months</li>
+              <li>Call recordings and call transcripts: 90 days on our voice platform, then permanently deleted</li>
+              <li>Chat transcripts and chatbot session data: 90 days on our chat platform, then permanently deleted</li>
+              <li>Call and chat summaries and the contact details you give us: kept with your enquiry record, in line with contact form submissions</li>
               <li>Analytics data: Up to 26 months</li>
               <li>Marketing communications: Until you unsubscribe</li>
               <li>Contractual records: 6 years after the end of the contract (Companies Act 2006)</li>
